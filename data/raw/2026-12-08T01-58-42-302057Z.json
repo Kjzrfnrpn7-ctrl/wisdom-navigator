@@ -1,0 +1,4862 @@
+[
+ {
+  "source": "AIHOT 热点Top10",
+  "source_url": "https://aihot.news/api/v1/hot-topics",
+  "source_type": "json",
+  "group": "AI",
+  "platform": "aihot",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "fetch_error",
+  "note": "打不开 HTTPError",
+  "elapsed_seconds": 0.735,
+  "items": []
+ },
+ {
+  "source": "AIHOT 精选流",
+  "source_url": "https://aihot.news/feed.xml",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "aihot",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "fetch_error",
+  "note": "打不开 HTTPError",
+  "elapsed_seconds": 0.741,
+  "items": []
+ },
+ {
+  "source": "量子位",
+  "source_url": "https://www.qbitai.com/feed",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "qbitai",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.4s",
+  "elapsed_seconds": 1.374,
+  "items": [
+   {
+    "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+    "url": "https://www.qbitai.com/2026/12/515883.html",
+    "time": "12-08 00:50",
+    "raw_time": "Tue, 08 Dec 2026 00:50:07 +0000"
+   },
+   {
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "url": "https://www.qbitai.com/2026/12/515849.html",
+    "time": "12-07 10:21",
+    "raw_time": "Mon, 07 Dec 2026 10:21:18 +0000"
+   },
+   {
+    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+    "url": "https://www.qbitai.com/2026/12/515845.html",
+    "time": "12-07 09:22",
+    "raw_time": "Mon, 07 Dec 2026 09:22:45 +0000"
+   },
+   {
+    "title": "评测，正在成为端侧AI的“最后一公里”",
+    "url": "https://www.qbitai.com/2026/12/515814.html",
+    "time": "12-07 08:03",
+    "raw_time": "Mon, 07 Dec 2026 08:03:39 +0000"
+   },
+   {
+    "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+    "url": "https://www.qbitai.com/2026/12/515803.html",
+    "time": "12-07 07:47",
+    "raw_time": "Mon, 07 Dec 2026 07:47:59 +0000"
+   },
+   {
+    "title": "就在周三！MEET2027就要来了！",
+    "url": "https://www.qbitai.com/2026/12/515731.html",
+    "time": "12-07 07:26",
+    "raw_time": "Mon, 07 Dec 2026 07:26:50 +0000"
+   },
+   {
+    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+    "url": "https://www.qbitai.com/2026/12/515753.html",
+    "time": "12-07 07:21",
+    "raw_time": "Mon, 07 Dec 2026 07:21:56 +0000"
+   },
+   {
+    "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+    "url": "https://www.qbitai.com/2026/12/515687.html",
+    "time": "12-07 06:21",
+    "raw_time": "Mon, 07 Dec 2026 06:21:22 +0000"
+   }
+  ]
+ },
+ {
+  "source": "InfoQ 中文",
+  "source_url": "https://www.infoq.cn/feed",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "infoq",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.6s",
+  "elapsed_seconds": 1.57,
+  "items": [
+   {
+    "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+    "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
+    "time": "12-07 19:00",
+    "raw_time": "Mon, 07 Dec 2026 19:00:32 GMT"
+   },
+   {
+    "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+    "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+    "time": "12-07 18:50",
+    "raw_time": "Mon, 07 Dec 2026 18:50:17 GMT"
+   },
+   {
+    "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+    "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
+    "time": "12-07 18:32",
+    "raw_time": "Mon, 07 Dec 2026 18:32:58 GMT"
+   },
+   {
+    "title": "叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题",
+    "url": "https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&utm_medium=article",
+    "time": "12-07 18:16",
+    "raw_time": "Mon, 07 Dec 2026 18:16:42 GMT"
+   },
+   {
+    "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京",
+    "url": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
+    "time": "12-07 16:39",
+    "raw_time": "Mon, 07 Dec 2026 16:39:27 GMT"
+   },
+   {
+    "title": "2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录",
+    "url": "https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article",
+    "time": "12-07 16:25",
+    "raw_time": "Mon, 07 Dec 2026 16:25:58 GMT"
+   },
+   {
+    "title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
+    "url": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
+    "time": "12-07 16:25",
+    "raw_time": "Mon, 07 Dec 2026 16:25:18 GMT"
+   },
+   {
+    "title": "缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路",
+    "url": "https://www.infoq.cn/article/afl2A0B3rOfQhBHYWBDZ?utm_source=rss&utm_medium=article",
+    "time": "12-07 16:00",
+    "raw_time": "Mon, 07 Dec 2026 16:00:00 GMT"
+   }
+  ]
+ },
+ {
+  "source": "橘鸦AI早报",
+  "source_url": "https://daily.juya.uk/rss.xml",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "juya",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "empty_or_unparsed",
+  "note": "0.1s",
+  "elapsed_seconds": 0.145,
+  "items": []
+ },
+ {
+  "source": "Readhub",
+  "source_url": "https://api.readhub.cn/topic/list?page=1&size=20",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "readhub",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.4s",
+  "elapsed_seconds": 1.358,
+  "items": [
+   {
+    "title": "开发者将早期 watchOS 移植至第七代 iPod nano",
+    "url": "",
+    "time": "12-08 01:55",
+    "raw_time": "2026-12-08T01:55:15.306Z"
+   },
+   {
+    "title": "开发者让 watchOS 跑在第七代 iPod nano",
+    "url": "https://www.itbear.com.cn/html/2026-12/1616879.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "第七代 iPod nano 迎来 watchOS 移植项目",
+    "url": "https://www.itbear.com.cn/html/2026-12/1616899.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "开发者成功将 watchOS 移植至第七代 iPod nano，支持表盘、音乐等功能",
+    "url": "https://www.ithome.com/1/038/318.htm",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特斯拉 FSD V15.0.3 开始推送：车位点选功能仍未加入",
+    "url": "",
+    "time": "12-08 01:55",
+    "raw_time": "2026-12-08T01:55:13.068Z"
+   },
+   {
+    "title": "特斯拉 FSD v15.0.3 在美小范围推送，大范围前再测试",
+    "url": "https://www.itbear.com.cn/html/2026-12/1616885.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特斯拉 FSD v15.0.3 版本在美国开启小范围推送",
+    "url": "https://www.ithome.com/1/038/328.htm",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特斯拉 FSD 新版本面向美版 Model Y 分批测试",
+    "url": "https://www.itbear.com.cn/html/2026-12/1616871.html",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "阮一峰周刊",
+  "source_url": "https://www.ruanyifeng.com/blog/atom.xml",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "ruanyifeng",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.1,
+  "items": [
+   {
+    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+    "time": "12-08 00:48",
+    "raw_time": "2026-12-08T00:48:55Z"
+   },
+   {
+    "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+    "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+    "time": "12-07 07:38",
+    "raw_time": "2026-12-07T07:38:59Z"
+   },
+   {
+    "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+    "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+    "time": "12-02 13:31",
+    "raw_time": "2026-12-02T13:31:14Z"
+   }
+  ]
+ },
+ {
+  "source": "知乎热榜",
+  "source_url": "https://api.zhihu.com/topstory/hot-lists/total?limit=20",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "zhihu",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.6s",
+  "elapsed_seconds": 1.59,
+  "items": [
+   {
+    "title": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？",
+    "url": "https://api.zhihu.com/questions/2113032793701750646",
+    "time": "12-06 14:11",
+    "raw_time": "1796566276"
+   },
+   {
+    "title": "独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如何维权？",
+    "url": "https://api.zhihu.com/questions/2113276539303487391",
+    "time": "12-07 06:19",
+    "raw_time": "1796624389"
+   },
+   {
+    "title": "广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？",
+    "url": "https://api.zhihu.com/questions/2113327369889003137",
+    "time": "12-07 09:41",
+    "raw_time": "1796636508"
+   },
+   {
+    "title": "中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？",
+    "url": "https://api.zhihu.com/questions/2113363648899051990",
+    "time": "12-07 12:05",
+    "raw_time": "1796645158"
+   },
+   {
+    "title": "C919、C929等国产大飞机亮相中国航展，中国商飞首日获超200架订单，怎样看待这一成绩？",
+    "url": "https://api.zhihu.com/questions/2113301822706410700",
+    "time": "12-07 08:00",
+    "raw_time": "1796630417"
+   },
+   {
+    "title": "华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？",
+    "url": "https://api.zhihu.com/questions/2113205883715055769",
+    "time": "12-07 01:39",
+    "raw_time": "1796607544"
+   },
+   {
+    "title": "儿子今年初二，最近我发现他偷偷吸烟，告诉他太小不能吸，他说朋友都吸，我该怎么制止他？",
+    "url": "https://api.zhihu.com/questions/2112914618263905757",
+    "time": "12-06 06:21",
+    "raw_time": "1796538101"
+   },
+   {
+    "title": "既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？",
+    "url": "https://api.zhihu.com/questions/2112112803897263829",
+    "time": "12-04 01:15",
+    "raw_time": "1796346933"
+   }
+  ]
+ },
+ {
+  "source": "百度热搜",
+  "source_url": "https://top.baidu.com/api/board?platform=wise&tab=realtime",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "baidu",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.2s",
+  "elapsed_seconds": 1.249,
+  "items": [
+   {
+    "title": "习近平主持党外人士座谈会",
+    "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "司机高速路上开智驾睡觉冲进施工区",
+    "url": "https://m.baidu.com/s?word=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "试飞员牺牲前说再做一遍一二三",
+    "url": "https://m.baidu.com/s?word=%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "多地迎“雪假” 学生怎么过",
+    "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "梁杰财案两名嫌疑人被控谋杀罪",
+    "url": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%A4%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E6%8E%A7%E8%B0%8B%E6%9D%80%E7%BD%AA&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "直击中国航展",
+    "url": "https://m.baidu.com/s?word=%E7%9B%B4%E5%87%BB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特斯拉市值一夜蒸发1.1万亿元",
+    "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "中方强烈谴责巴基斯坦恐袭事件",
+    "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6&sa=fyb_news",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "百度热搜直连",
+  "source_url": "https://top.baidu.com/board?tab=realtime",
+  "source_type": "sdata",
+  "group": "热榜",
+  "platform": "baidu",
+  "lang": "zh",
+  "fallback_for": "百度热搜",
+  "status": "items",
+  "note": "1.6s",
+  "elapsed_seconds": 1.623,
+  "items": [
+   {
+    "title": "习近平主持党外人士座谈会",
+    "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "司机高速路上开智驾睡觉冲进施工区",
+    "url": "https://www.baidu.com/s?wd=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "试飞员牺牲前说再做一遍一二三",
+    "url": "https://www.baidu.com/s?wd=%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "多地迎“雪假” 学生怎么过",
+    "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "梁杰财案两名嫌疑人被控谋杀罪",
+    "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%A4%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E6%8E%A7%E8%B0%8B%E6%9D%80%E7%BD%AA&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "直击中国航展",
+    "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特斯拉市值一夜蒸发1.1万亿元",
+    "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "中方强烈谴责巴基斯坦恐袭事件",
+    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "B站热门",
+  "source_url": "https://api.bilibili.com/x/web-interface/popular?ps=20&pn=1",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "bilibili",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.6s",
+  "elapsed_seconds": 0.63,
+  "items": [
+   {
+    "title": "G.E.M.邓紫棋【任天堂】MV（官方｜4K超清）",
+    "url": "https://b23.tv/BV1W3CGziEyk",
+    "time": "12-07 11:00",
+    "raw_time": "1796641200"
+   },
+   {
+    "title": "GEM鄧紫棋",
+    "url": "",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "两个多月调查，终于取得证据",
+    "url": "https://b23.tv/BV1TUkQzSErX",
+    "time": "12-07 11:17",
+    "raw_time": "1796642226"
+   },
+   {
+    "title": "渔猎齐哥",
+    "url": "",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "考研政治一页纸（2小时速成选择）",
+    "url": "https://b23.tv/BV1Vkk9zaEjG",
+    "time": "12-07 16:37",
+    "raw_time": "1796661467"
+   },
+   {
+    "title": "【纪录片】蓝色和声 01 蓝色",
+    "url": "https://b23.tv/BV1E5kpznEu8",
+    "time": "12-05 03:00",
+    "raw_time": "1796439602"
+   },
+   {
+    "title": "哔哩哔哩纪录片",
+    "url": "",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "人类统一不爽行为：",
+    "url": "https://b23.tv/BV1JnkSzcE3z",
+    "time": "12-07 09:30",
+    "raw_time": "1796635800"
+   }
+  ]
+ },
+ {
+  "source": "头条热榜",
+  "source_url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "toutiao",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.4s",
+  "elapsed_seconds": 1.403,
+  "items": [
+   {
+    "title": "大雪过后北京实现雪人自由",
+    "url": "https://www.toutiao.com/trending/7715689189047615529/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715689189047615529%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A7%E9%9B%AA%E8%BF%87%E5%90%8E%E5%8C%97%E4%BA%AC%E5%AE%9E%E7%8E%B0%E9%9B%AA%E4%BA%BA%E8%87%AA%E7%94%B1%22%7D&rank=&style_id=40132&topic_id=7715689189047615529",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "绍伊古抵京",
+    "url": "https://www.toutiao.com/trending/7716458140358852646/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716458140358852646%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BB%8D%E4%BC%8A%E5%8F%A4%E6%8A%B5%E4%BA%AC%22%7D&rank=&style_id=40132&topic_id=7716458140358852646",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "全球唯一！月球正背面月壤同框航展",
+    "url": "https://www.toutiao.com/article/7716430447818949120",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "梁杰财案两名嫌疑人被控谋杀罪",
+    "url": "https://www.toutiao.com/trending/7716430496279940650/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716430496279940650%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%A4%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E6%8E%A7%E8%B0%8B%E6%9D%80%E7%BD%AA%22%7D&rank=&style_id=40132&topic_id=7716430496279940650",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "解放军拎出了珠海航展最靓的包",
+    "url": "https://www.toutiao.com/trending/7716076733666115603/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716076733666115603%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A7%A3%E6%94%BE%E5%86%9B%E6%8B%8E%E5%87%BA%E4%BA%86%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E6%9C%80%E9%9D%93%E7%9A%84%E5%8C%85%22%7D&rank=&style_id=40132&topic_id=7716076733666115603",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "泽连斯基：无法判断特朗普是不是朋友",
+    "url": "https://www.toutiao.com/trending/7716707243919442483/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716707243919442483%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%EF%BC%9A%E6%97%A0%E6%B3%95%E5%88%A4%E6%96%AD%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%AF%E4%B8%8D%E6%98%AF%E6%9C%8B%E5%8F%8B%22%7D&rank=&style_id=40132&topic_id=7716707243919442483",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "遇袭中国厨师手机屏保写着平安幸福",
+    "url": "https://www.toutiao.com/trending/7716563372695601715/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716563372695601715%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%81%87%E8%A2%AD%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E6%89%8B%E6%9C%BA%E5%B1%8F%E4%BF%9D%E5%86%99%E7%9D%80%E5%B9%B3%E5%AE%89%E5%B9%B8%E7%A6%8F%22%7D&rank=&style_id=40132&topic_id=7716563372695601715",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "试飞员牺牲前说再做一遍一二三",
+    "url": "https://www.toutiao.com/trending/7716521463352246291/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716521463352246291%22%2C%22hot_board_impr_id%22%3A%2220261208095834C9271231D52D2BB9CB1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89%22%7D&rank=&style_id=40132&topic_id=7716521463352246291",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "澎湃热榜",
+  "source_url": "https://cache.thepaper.cn/contentapi/wwwIndex/rightSidebar",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "thepaper",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "2.6s",
+  "elapsed_seconds": 2.604,
+  "items": [
+   {
+    "title": "珠海航展现役战机大方展示",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34649882",
+    "time": "12-07 23:58",
+    "raw_time": "2小时前"
+   },
+   {
+    "title": "中俄将举行第二十一轮战略安全磋商",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34648160",
+    "time": "12-07 14:58",
+    "raw_time": "11小时前"
+   },
+   {
+    "title": "湖南省委原常委隋忠诚已任湖南省人大常委会领导",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34650734",
+    "time": "12-08 01:48",
+    "raw_time": "10分钟前"
+   },
+   {
+    "title": "视频丨中国新一代科幻战机“金乌”实体模型首次亮相中国航展",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34650617",
+    "time": "12-08 01:42",
+    "raw_time": "16分钟前"
+   },
+   {
+    "title": "中共中央政治局召开会议，中共中央总书记习近平主持会议",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34645190",
+    "time": "12-07 06:58",
+    "raw_time": "19小时前"
+   },
+   {
+    "title": "上海市委主要负责同志职务调整",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34646570",
+    "time": "12-07 10:58",
+    "raw_time": "15小时前"
+   },
+   {
+    "title": "上海市召开全市领导干部会议，石泰峰宣布中央决定，张国清讲话",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34647385",
+    "time": "12-07 12:58",
+    "raw_time": "13小时前"
+   },
+   {
+    "title": "大学应有的模样｜少一些量化考核，多一些成长留白",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34555572",
+    "time": "12-07 01:58",
+    "raw_time": "1天前"
+   }
+  ]
+ },
+ {
+  "source": "贴吧热议",
+  "source_url": "https://tieba.baidu.com/hottopic/browse/topicList",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "tieba",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.2s",
+  "elapsed_seconds": 1.238,
+  "items": [
+   {
+    "title": "BLG野辅认证运营没黑Bin",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373554&topic_name=BLG%E9%87%8E%E8%BE%85%E8%AE%A4%E8%AF%81%E8%BF%90%E8%90%A5%E6%B2%A1%E9%BB%91Bin",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "吧友神预言一人之下黑管身份",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373557&topic_name=%E5%90%A7%E5%8F%8B%E7%A5%9E%E9%A2%84%E8%A8%80%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%E9%BB%91%E7%AE%A1%E8%BA%AB%E4%BB%BD",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "中餐申遗名单北京菜霸榜",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373555&topic_name=%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E5%90%8D%E5%8D%95%E5%8C%97%E4%BA%AC%E8%8F%9C%E9%9C%B8%E6%A6%9C",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "杭州叫停流浪狗万窝活动",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373556&topic_name=%E6%9D%AD%E5%B7%9E%E5%8F%AB%E5%81%9C%E6%B5%81%E6%B5%AA%E7%8B%97%E4%B8%87%E7%AA%9D%E6%B4%BB%E5%8A%A8",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "23周年年度评选来了",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373317&topic_name=23%E5%91%A8%E5%B9%B4%E5%B9%B4%E5%BA%A6%E8%AF%84%E9%80%89%E6%9D%A5%E4%BA%86",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "外交部回应GTA6涉台错误",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373396&topic_name=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94GTA6%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "吧友盘点复联二代英雄",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373426&topic_name=%E5%90%A7%E5%8F%8B%E7%9B%98%E7%82%B9%E5%A4%8D%E8%81%94%E4%BA%8C%E4%BB%A3%E8%8B%B1%E9%9B%84",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "京介疑似被猎鹰下放替补席",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373395&topic_name=%E4%BA%AC%E4%BB%8B%E7%96%91%E4%BC%BC%E8%A2%AB%E7%8C%8E%E9%B9%B0%E4%B8%8B%E6%94%BE%E6%9B%BF%E8%A1%A5%E5%B8%AD",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "参考消息",
+  "source_url": "https://china.cankaoxiaoxi.com/json/channel/zhongguo/list.json",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "cankaoxiaoxi",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.6s",
+  "elapsed_seconds": 1.597,
+  "items": [
+   {
+    "title": "俄罗斯王牌飞行员称赞中国飞行员：堪称榜样",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/07/cebab69711dd4ea3b53e2c452f554d0b.html",
+    "time": "12-07 16:56",
+    "raw_time": "2026-12-07 16:56:27"
+   },
+   {
+    "title": "台媒：两岸共促产业数智化大有可为",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/07/112db04bba744933ac4e9ee3bac1db3b.html",
+    "time": "12-07 17:20",
+    "raw_time": "2026-12-07 17:20:34"
+   },
+   {
+    "title": "外媒关注中国探测器首次获取小行星样品",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/07/0ab0b36ba2b042d58f7322d58c3fcc7e.html",
+    "time": "12-07 15:56",
+    "raw_time": "2026-12-07 15:56:12"
+   },
+   {
+    "title": "墨媒：中国成为墨西哥主要贸易伙伴",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/07/59915c32da3a45ca977a3c5d36ecb8c6.html",
+    "time": "12-07 15:56",
+    "raw_time": "2026-12-07 15:56:12"
+   },
+   {
+    "title": "珠海航展拉开大幕！这些看点不容错过",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/07/2c11e5c81a984e059e1792bcf56aaa80.html",
+    "time": "12-07 06:52",
+    "raw_time": "2026-12-07 06:52:09"
+   },
+   {
+    "title": "非媒：中国发展确定性给世界带来启示",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/06/b8ad42670bbc4e88bcacaae59c106681.html",
+    "time": "12-06 15:32",
+    "raw_time": "2026-12-06 15:32:05"
+   },
+   {
+    "title": "英媒记者感叹深圳之行：“我看到了未来，它行得通”",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/06/72ffa0f25d8f46c68f9a02e5b3a49668.html",
+    "time": "12-06 15:32",
+    "raw_time": "2026-12-06 15:32:05"
+   },
+   {
+    "title": "珠海航展30年，何以不平凡？",
+    "url": "https://ckxxapp.ckxx.net/pages/2026/12/06/e4cfc50894414c5a83e9be9e88201bde.html",
+    "time": "12-06 07:07",
+    "raw_time": "2026-12-06 07:07:15"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 微博",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=weibo",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "weibo",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.418,
+  "items": [
+   {
+    "title": "没有成本全是利润",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&t=31&band_rank=1&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "桂D7B755隧道教科书式救援",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4%23&t=31&band_rank=2&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "文化中国行大雪节气",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%8C%96%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%23&t=31&band_rank=3&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "已婚女子趁男友午睡将其杀害",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B2%E5%A9%9A%E5%A5%B3%E5%AD%90%E8%B6%81%E7%94%B7%E5%8F%8B%E5%8D%88%E7%9D%A1%E5%B0%86%E5%85%B6%E6%9D%80%E5%AE%B3%23&t=31&band_rank=4&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "多家车企智驾要收费了",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E8%A6%81%E6%94%B6%E8%B4%B9%E4%BA%86%23&t=31&band_rank=5&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "新跑男和五哈的出场费",
+    "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E8%B7%91%E7%94%B7%E5%92%8C%E4%BA%94%E5%93%88%E7%9A%84%E5%87%BA%E5%9C%BA%E8%B4%B9%23&t=31&band_rank=6&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "95后女生1年花3万元保养身体",
+    "url": "https://s.weibo.com/weibo?q=%2395%E5%90%8E%E5%A5%B3%E7%94%9F1%E5%B9%B4%E8%8A%B13%E4%B8%87%E5%85%83%E4%BF%9D%E5%85%BB%E8%BA%AB%E4%BD%93%23&t=31&band_rank=7&Refer=top",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "几十名挑山工抬1.5吨变压器游客发声",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%87%A0%E5%8D%81%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E6%B8%B8%E5%AE%A2%E5%8F%91%E5%A3%B0%23&t=31&band_rank=8&Refer=top",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 抖音",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=douyin",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "douyin",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.407,
+  "items": [
+   {
+    "title": "外交部强烈谴责巴基斯坦恐袭事件",
+    "url": "https://www.douyin.com/hot/2786666",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "第十六届中国航展",
+    "url": "https://www.douyin.com/hot/2767863",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "这堂青春课跨越百年而来",
+    "url": "https://www.douyin.com/hot/2787326",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "歼35A飞行表演尾焰喷出马赫环",
+    "url": "https://www.douyin.com/hot/2785991",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "英媒称曼城将被扣207分",
+    "url": "https://www.douyin.com/hot/2786189",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "2026我的旅途之最",
+    "url": "https://www.douyin.com/hot/2786609",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "请选择你的冬日本命旅行",
+    "url": "https://www.douyin.com/hot/2786494",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "美股三大股指收盘集体下跌",
+    "url": "https://www.douyin.com/hot/2787374",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 掘金",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=juejin",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "juejin",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.363,
+  "items": [
+   {
+    "title": "26 岁程序员从负债 30 万到资产百万的真实复盘",
+    "url": "https://juejin.cn/post/7716008835849732122",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？",
+    "url": "https://juejin.cn/post/7715284568967462962",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "WorkBuddy 固然很香，但豆姐她免费呀",
+    "url": "https://juejin.cn/post/7715678521902186505",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+    "url": "https://juejin.cn/post/7715588442160742440",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "绝了，Gemini 可以免费白嫖了",
+    "url": "https://juejin.cn/post/7716453038512472090",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "当你的竞争对手是一个会用 AI 的实习生",
+    "url": "https://juejin.cn/post/7716068321631928320",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "Electron 桌宠穿透：从 40ms 轮询到多矩形 + 心跳",
+    "url": "https://juejin.cn/post/7715418967343185974",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "写页面的人变少了，但前端并没有变简单：写在 2026 年末",
+    "url": "https://juejin.cn/post/7716419425365475354",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 虎扑",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=hupu",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "hupu",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.409,
+  "items": [
+   {
+    "title": "GTA6犯浑：海外游戏也不能挑战一个中国原则！",
+    "url": "https://bbs.hupu.com/644473463.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "他父母这得算遗弃罪了吧",
+    "url": "https://bbs.hupu.com/644483430.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "X上中文世界全是比特币爆仓的哭喊声，有一种被血洗后的凄凉感。 ​​​",
+    "url": "https://bbs.hupu.com/644474482.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "官方通报出来了，这场事故的主要责任就是大巴司机，自己跑了丢下乘客",
+    "url": "https://bbs.hupu.com/644453364.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "“何不食肉糜” 风波再升级？赵本山一家人吃饭，被网友质疑摆拍",
+    "url": "https://bbs.hupu.com/644473800.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "26名遇难者全为鲁BC3986乘客，生还者讲述：客车驾驶员未在起始阶段开车门让乘客及时逃离、未组织及时逃生，后两名驾驶员和售票员自行逃离",
+    "url": "https://bbs.hupu.com/644451503.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "为什么到现在还有人质疑历史得分王经常走步？真是一个敢说一个敢信。。",
+    "url": "https://bbs.hupu.com/644475639.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "唐国强这段话的含金量还在上升",
+    "url": "https://bbs.hupu.com/644477850.html",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 财联社热门",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=cls-hot",
+  "source_type": "json",
+  "group": "财经",
+  "platform": "cls",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.365,
+  "items": [
+   {
+    "title": "【早报】特斯拉一夜大跌超10%、英伟达4个交易日累跌16%；中概股逆势上涨；原油下挫、黄金收涨",
+    "url": "https://www.cls.cn/detail/2555529",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "国家队重仓的哪些ETF又被大手笔增持？23只10月以来流入6810亿",
+    "url": "https://www.cls.cn/detail/2555275",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT",
+    "url": "https://www.cls.cn/detail/2555540",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "【数读IPO】光模块概念股，今日上市",
+    "url": "https://www.cls.cn/detail/2555530",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "事关数据中心，马斯克、黑石集团被民主党要员盯上",
+    "url": "https://www.cls.cn/detail/2555503",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "再给新办法划重点！空间打开，让长钱持续进来，也要装进更多权益资产",
+    "url": "https://www.cls.cn/detail/2555600",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "美股收盘：英伟达阴霾不散三大指数集体收跌 中概股逆势走强",
+    "url": "https://www.cls.cn/detail/2555518",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "“天胶”价格创9年以来新高 胎企提价却难追成本 合成橡胶迎替代机会？",
+    "url": "https://www.cls.cn/detail/2555277",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "金十快讯",
+  "source_url": "https://www.jin10.com/flash_newest.js",
+  "source_type": "js",
+  "group": "财经",
+  "platform": "jin10",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.1s",
+  "elapsed_seconds": 1.147,
+  "items": [
+   {
+    "title": "多只黄金ETF涨幅居前，黄金股ETF国泰、黄金股ETF华夏、黄金股ETF工银涨超3%。",
+    "url": "https://flash.jin10.com/detail/20261208095653669800",
+    "time": "12-08 09:56",
+    "raw_time": "2026-12-08 09:56:53"
+   },
+   {
+    "title": "Chip selloff, weak Japan GDP push bond yields lower",
+    "url": "https://flash.jin10.com/detail/20261208095536806800",
+    "time": "12-08 09:55",
+    "raw_time": "2026-12-08 09:55:36"
+   },
+   {
+    "title": "日本10年国债收益率",
+    "url": "https://flash.jin10.com/detail/99162707",
+    "time": "12-08 09:55",
+    "raw_time": "2026-12-08 09:55:33"
+   },
+   {
+    "title": "O-Film shares surged to the daily limit, with turnover topping 600 mln yuan.",
+    "url": "https://flash.jin10.com/detail/20261208095529910800",
+    "time": "12-08 09:55",
+    "raw_time": "2026-12-08 09:55:29"
+   },
+   {
+    "title": "欧菲光短线拉升涨停，成交额超6亿元。",
+    "url": "https://flash.jin10.com/detail/20261208095527791800",
+    "time": "12-08 09:55",
+    "raw_time": "2026-12-08 09:55:27"
+   },
+   {
+    "title": "请升级APP后查看",
+    "url": "https://flash.jin10.com/detail/28779962",
+    "time": "12-08 09:55",
+    "raw_time": "2026-12-08 09:55:27"
+   },
+   {
+    "title": "布伦特原油",
+    "url": "https://flash.jin10.com/detail/26936358",
+    "time": "12-08 09:54",
+    "raw_time": "2026-12-08 09:54:54"
+   },
+   {
+    "title": "Katz says Eisenkot’s government announcement aimed to block Iran strike; party rejects claim",
+    "url": "https://flash.jin10.com/detail/20261208095431282800",
+    "time": "12-08 09:54",
+    "raw_time": "2026-12-08 09:54:31"
+   }
+  ]
+ },
+ {
+  "source": "36氪快讯",
+  "source_url": "https://www.36kr.com/newsflashes",
+  "source_type": "html",
+  "group": "财经",
+  "platform": "36kr",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.8s",
+  "elapsed_seconds": 1.786,
+  "items": [
+   {
+    "title": "三星DRAM四季度再涨价20%",
+    "url": "https://www.36kr.com/newsflashes/4102928925443846",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "“博辉合生”完成数千万元Pre-A轮融资",
+    "url": "https://www.36kr.com/newsflashes/4102915804710661",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "Meta取消数据中心项目保密协议",
+    "url": "https://www.36kr.com/newsflashes/4102905790498310",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "央行：12月8日开展了1855亿元隔夜逆回购操作",
+    "url": "https://www.36kr.com/newsflashes/4102904677566214",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "A股三大指数集体低开，N猎奇智能上市首日开涨361.4%",
+    "url": "https://www.36kr.com/newsflashes/4102902405334784",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "恒指开盘涨0.21%，恒生科技指数涨0.36%",
+    "url": "https://www.36kr.com/newsflashes/4102897487775496",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "12月8日人民币对美元中间价调升11个基点",
+    "url": "https://www.36kr.com/newsflashes/4102894168213256",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "中卢金融合作深化，双币种债券在卢森堡上市",
+    "url": "https://www.36kr.com/newsflashes/4102887943161351",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "IT之家",
+  "source_url": "https://www.ithome.com/rss/",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "ithome",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.385,
+  "items": [
+   {
+    "title": "OrangePi 海思 Hi3403 开发板 AIFLY 发布：面向 AI 视觉应用，提供 10.4TOPS 算力",
+    "url": "https://www.ithome.com/1/038/358.htm",
+    "time": "12-08 01:42",
+    "raw_time": "Tue, 08 Dec 2026 01:42:46 GMT"
+   },
+   {
+    "title": "充电宝“防爆袋”火了：专家称耐高温宣传可能存在误导，密闭空间反而帮倒忙",
+    "url": "https://www.ithome.com/1/038/357.htm",
+    "time": "12-08 01:38",
+    "raw_time": "Tue, 08 Dec 2026 01:38:20 GMT"
+   },
+   {
+    "title": "微软 XBOX 上线苹果与谷歌账号注册登录支持，覆盖主机、PC 及移动端",
+    "url": "https://www.ithome.com/1/038/356.htm",
+    "time": "12-08 01:36",
+    "raw_time": "Tue, 08 Dec 2026 01:36:07 GMT"
+   },
+   {
+    "title": "CounterPoint 报告 2026Q3 全球手机芯片格局：联发科 28% 稳居第一，华为海思同比翻倍至 6%",
+    "url": "https://www.ithome.com/1/038/354.htm",
+    "time": "12-08 01:33",
+    "raw_time": "Tue, 08 Dec 2026 01:33:58 GMT"
+   },
+   {
+    "title": "全球仅此一台：路虎纯电揽胜 SV Aura 亮相，灵感来自莫桑比克珍贵红宝石",
+    "url": "https://www.ithome.com/1/038/353.htm",
+    "time": "12-08 01:30",
+    "raw_time": "Tue, 08 Dec 2026 01:30:53 GMT"
+   },
+   {
+    "title": "XBOX 不再只认微软账号：苹果、谷歌均可注册登录，耗时缩短一半",
+    "url": "https://www.ithome.com/1/038/352.htm",
+    "time": "12-08 01:28",
+    "raw_time": "Tue, 08 Dec 2026 01:28:19 GMT"
+   },
+   {
+    "title": "内存成本压力之下，Fairphone (Gen. 6+) 与 (Gen. 6) 智能手机各涨价 100 欧元",
+    "url": "https://www.ithome.com/1/038/351.htm",
+    "time": "12-08 01:25",
+    "raw_time": "Tue, 08 Dec 2026 01:25:30 GMT"
+   },
+   {
+    "title": "特斯拉 TAD（FSD） v14.3.13 在欧洲推送：强化学习模块升级，响应速度提升 20%",
+    "url": "https://www.ithome.com/1/038/350.htm",
+    "time": "12-08 01:24",
+    "raw_time": "Tue, 08 Dec 2026 01:24:02 GMT"
+   }
+  ]
+ },
+ {
+  "source": "钛媒体",
+  "source_url": "https://www.tmtpost.com/rss.xml",
+  "source_type": "rss",
+  "group": "财经",
+  "platform": "tmtpost",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "2.3s",
+  "elapsed_seconds": 2.278,
+  "items": [
+   {
+    "title": "不只是换个入口，JoyAI能帮京东抢下AI决策起点么？",
+    "url": "https://www.tmtpost.com/8231968.html",
+    "time": "12-08 01:41",
+    "raw_time": "Tue, 08 Dec 2026 09:41:12 +0800"
+   },
+   {
+    "title": "办公agent的红火，可能只是为了划地盘的“内部路演”",
+    "url": "https://www.tmtpost.com/8231658.html",
+    "time": "12-08 01:41",
+    "raw_time": "Tue, 08 Dec 2026 09:41:07 +0800"
+   },
+   {
+    "title": "一场“没提合并”的股东大会，反而暴露了特斯拉的真实站位",
+    "url": "https://www.tmtpost.com/8231979.html",
+    "time": "12-08 01:35",
+    "raw_time": "Tue, 08 Dec 2026 09:35:05 +0800"
+   },
+   {
+    "title": "不会编程的小伙做了款AI游戏，还惊动了马斯克？",
+    "url": "https://www.tmtpost.com/8231769.html",
+    "time": "12-08 01:32",
+    "raw_time": "Tue, 08 Dec 2026 09:32:04 +0800"
+   },
+   {
+    "title": "腾讯、阿里、字节收紧外部大模型使用：大厂的AI自由正在消失？",
+    "url": "https://www.tmtpost.com/8232003.html",
+    "time": "12-08 01:27",
+    "raw_time": "Tue, 08 Dec 2026 09:27:47 +0800"
+   },
+   {
+    "title": "具身智能的冬天，资本给“确定性”开出600亿价码",
+    "url": "https://www.tmtpost.com/8231743.html",
+    "time": "12-08 01:27",
+    "raw_time": "Tue, 08 Dec 2026 09:27:41 +0800"
+   },
+   {
+    "title": "中国基带芯片，尚在远征",
+    "url": "https://www.tmtpost.com/8231650.html",
+    "time": "12-08 01:27",
+    "raw_time": "Tue, 08 Dec 2026 09:27:36 +0800"
+   },
+   {
+    "title": "Edge AI Daily 早报（12月8日）",
+    "url": "https://www.tmtpost.com/8232120.html",
+    "time": "12-08 00:47",
+    "raw_time": "Tue, 08 Dec 2026 08:47:14 +0800"
+   }
+  ]
+ },
+ {
+  "source": "华尔街见闻快讯",
+  "source_url": "https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=20",
+  "source_type": "json",
+  "group": "财经",
+  "platform": "wallstreetcn",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "fetch_error",
+  "note": "打不开 URLError",
+  "elapsed_seconds": 0.108,
+  "items": []
+ },
+ {
+  "source": "新浪科技",
+  "source_url": "https://feed.mix.sina.com.cn/api/roll/get?pageid=372&lid=2431&num=20",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "sina",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.1s",
+  "elapsed_seconds": 1.057,
+  "items": [
+   {
+    "title": "千寻智能开源具身基础模型Spirit v1.8，破解“数据虚胖”难题",
+    "url": "https://finance.sina.com.cn/tech/shenji/2026-12-08/doc-inkcktqp6662962.shtml",
+    "time": "12-08 01:48",
+    "raw_time": "1796694497"
+   },
+   {
+    "title": "李云飞：比亚迪百万员工全员缴纳五险一金，2025年社保费超200亿",
+    "url": "https://finance.sina.com.cn/tech/shenji/2026-12-08/doc-inkcktqp6653605.shtml",
+    "time": "12-08 01:40",
+    "raw_time": "1796694042"
+   },
+   {
+    "title": "礼来：新药减重效果优于替尔泊肽，计划于2027年第一季度在美提交上市申请｜药财局",
+    "url": "https://finance.sina.com.cn/tech/shenji/2026-12-08/doc-inkckphr6766362.shtml",
+    "time": "12-08 01:25",
+    "raw_time": "1796693120"
+   },
+   {
+    "title": "去了趟开源鸿蒙养老院  我发现老人们过得比我还科幻",
+    "url": "https://finance.sina.com.cn/tech/it/2026-12-08/doc-inkckphr6750422.shtml",
+    "time": "12-08 01:10",
+    "raw_time": "1796692240"
+   },
+   {
+    "title": "阿里HappyWan视频模型发布，支持最长45秒视频直出",
+    "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpft3115998.shtml",
+    "time": "12-08 00:53",
+    "raw_time": "1796691203"
+   },
+   {
+    "title": "大国重器明星装备“C位”登场 珠海航展见证精密智造迭代升级",
+    "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckasv6791888.shtml",
+    "time": "12-07 18:55",
+    "raw_time": "1796669728"
+   },
+   {
+    "title": "国产头部eVTOL集体亮相 行业进入适航取证关键期",
+    "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckasv6791872.shtml",
+    "time": "12-07 18:55",
+    "raw_time": "1796669727"
+   },
+   {
+    "title": "“太空运费”下降 多款火箭集中亮相",
+    "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckhyt6773203.shtml",
+    "time": "12-07 16:00",
+    "raw_time": "1796659200"
+   }
+  ]
+ },
+ {
+  "source": "爱范儿",
+  "source_url": "https://www.ifanr.com/feed",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "ifanr",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.0s",
+  "elapsed_seconds": 1.022,
+  "items": [
+   {
+    "title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store",
+    "url": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-08 01:48",
+    "raw_time": "Tue, 08 Dec 2026 01:48:02 +0000"
+   },
+   {
+    "title": "14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
+    "url": "https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-08 01:43",
+    "raw_time": "Tue, 08 Dec 2026 01:43:56 +0000"
+   },
+   {
+    "title": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
+    "url": "https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-08 01:07",
+    "raw_time": "Tue, 08 Dec 2026 01:07:06 +0000"
+   },
+   {
+    "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+    "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-08 00:17",
+    "raw_time": "Tue, 08 Dec 2026 00:17:44 +0000"
+   },
+   {
+    "title": "国产大模型的天花板，不该由英伟达决定",
+    "url": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-07 10:47",
+    "raw_time": "Mon, 07 Dec 2026 10:47:24 +0000"
+   },
+   {
+    "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
+    "url": "https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-07 10:02",
+    "raw_time": "Mon, 07 Dec 2026 10:02:52 +0000"
+   },
+   {
+    "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+    "url": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-07 04:00",
+    "raw_time": "Mon, 07 Dec 2026 04:00:00 +0000"
+   },
+   {
+    "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+    "url": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign",
+    "time": "12-07 02:51",
+    "raw_time": "Mon, 07 Dec 2026 02:51:15 +0000"
+   }
+  ]
+ },
+ {
+  "source": "极客公园",
+  "source_url": "https://www.geekpark.net/rss",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "geekpark",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "4.8s",
+  "elapsed_seconds": 4.802,
+  "items": [
+   {
+    "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+    "url": "http://www.geekpark.net/news/375031",
+    "time": "12-08 00:41",
+    "raw_time": "Tue, 08 Dec 2026 08:41:13 +0800"
+   },
+   {
+    "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+    "url": "http://www.geekpark.net/news/375030",
+    "time": "12-07 17:43",
+    "raw_time": "Tue, 08 Dec 2026 01:43:52 +0800"
+   },
+   {
+    "title": "国产大模型，出了一口恶气",
+    "url": "http://www.geekpark.net/news/375027",
+    "time": "12-07 14:19",
+    "raw_time": "Mon, 07 Dec 2026 22:19:00 +0800"
+   },
+   {
+    "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+    "url": "http://www.geekpark.net/news/374949",
+    "time": "12-07 00:27",
+    "raw_time": "Mon, 07 Dec 2026 08:27:55 +0800"
+   },
+   {
+    "title": "当好产品开始懂得「分寸感」：2026 年度极客最爱好物",
+    "url": "http://www.geekpark.net/news/374948",
+    "time": "12-06 09:09",
+    "raw_time": "Sun, 06 Dec 2026 17:09:31 +0800"
+   },
+   {
+    "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+    "url": "http://www.geekpark.net/news/374941",
+    "time": "12-06 00:38",
+    "raw_time": "Sun, 06 Dec 2026 08:38:58 +0800"
+   },
+   {
+    "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+    "url": "http://www.geekpark.net/news/374938",
+    "time": "12-05 14:16",
+    "raw_time": "Sat, 05 Dec 2026 22:16:46 +0800"
+   },
+   {
+    "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+    "url": "http://www.geekpark.net/news/374937",
+    "time": "12-05 08:44",
+    "raw_time": "Sat, 05 Dec 2026 16:44:58 +0800"
+   }
+  ]
+ },
+ {
+  "source": "雷峰网",
+  "source_url": "https://www.leiphone.com/feed",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "leiphone",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "4.1s",
+  "elapsed_seconds": 4.072,
+  "items": [
+   {
+    "title": "扣子官宣品牌升级为“TRAE轻量版”",
+    "url": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+    "time": "12-07 10:22",
+    "raw_time": "Mon, 07 Dec 2026 18:22:00 +0800"
+   },
+   {
+    "title": "AI芯片越做越大，先进封装怎么跟？",
+    "url": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
+    "time": "12-07 10:18",
+    "raw_time": "Mon, 07 Dec 2026 18:18:00 +0800"
+   },
+   {
+    "title": "碳硅道统｜全维推演（14）‑生物—电子混合系统的六阶审计链条",
+    "url": "https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html",
+    "time": "12-07 10:14",
+    "raw_time": "Mon, 07 Dec 2026 18:14:00 +0800"
+   },
+   {
+    "title": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+    "url": "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html",
+    "time": "12-07 10:12",
+    "raw_time": "Mon, 07 Dec 2026 18:12:00 +0800"
+   },
+   {
+    "title": "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺",
+    "url": "https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html",
+    "time": "12-07 08:59",
+    "raw_time": "Mon, 07 Dec 2026 16:59:00 +0800"
+   },
+   {
+    "title": "商汤大装置携手昆明市呈贡区，打造万P国产智算集群",
+    "url": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
+    "time": "12-07 08:09",
+    "raw_time": "Mon, 07 Dec 2026 16:09:00 +0800"
+   },
+   {
+    "title": "中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约",
+    "url": "https://www.leiphone.com/category/industrynews/1XxyZ5Ni9py4mOft.html",
+    "time": "12-07 07:21",
+    "raw_time": "Mon, 07 Dec 2026 15:21:00 +0800"
+   },
+   {
+    "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026",
+    "url": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
+    "time": "12-07 06:01",
+    "raw_time": "Mon, 07 Dec 2026 14:01:00 +0800"
+   }
+  ]
+ },
+ {
+  "source": "cnBeta",
+  "source_url": "https://www.cnbeta.com.tw/backend.php",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "cnbeta",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "4.7s",
+  "elapsed_seconds": 4.691,
+  "items": [
+   {
+    "title": "英国16岁以下未成年人将自5月26日起被禁止使用社交媒体账号",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589802.htm",
+    "time": "12-07 23:10",
+    "raw_time": "Mon, 07 Dec 2026 23:10:39 GMT"
+   },
+   {
+    "title": "Solidigm已取消其在纽约投资450亿美元的NAND工厂项目",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589800.htm",
+    "time": "12-07 23:09",
+    "raw_time": "Mon, 07 Dec 2026 23:09:58 GMT"
+   },
+   {
+    "title": "英伟达被指与中国监管部门达成秘密协议 帮助其AI实验室迎头赶上",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589798.htm",
+    "time": "12-07 23:09",
+    "raw_time": "Mon, 07 Dec 2026 23:09:16 GMT"
+   },
+   {
+    "title": "微软为OneDrive推出跨平台改进 新增库、快捷方式和移动端界面",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589796.htm",
+    "time": "12-07 23:07",
+    "raw_time": "Mon, 07 Dec 2026 23:07:44 GMT"
+   },
+   {
+    "title": "曝《GTA6》PC版目标为2027年第一季度 Steam是否同步发售仍未定",
+    "url": "https://www.cnbeta.com.tw/articles/game/1589794.htm",
+    "time": "12-07 23:04",
+    "raw_time": "Mon, 07 Dec 2026 23:04:08 GMT"
+   },
+   {
+    "title": "暴雪确认2027年停办暴雪嘉年华 2028年11月回归阿纳海姆",
+    "url": "https://www.cnbeta.com.tw/articles/game/1589792.htm",
+    "time": "12-07 23:04",
+    "raw_time": "Mon, 07 Dec 2026 23:04:02 GMT"
+   },
+   {
+    "title": "《塞尔达传说》真人电影宣传册曝光 据称可在日本任天堂门店领取",
+    "url": "https://www.cnbeta.com.tw/articles/movie/1589790.htm",
+    "time": "12-07 23:03",
+    "raw_time": "Mon, 07 Dec 2026 23:03:42 GMT"
+   },
+   {
+    "title": "好莱坞女星自述等待金球奖提名揭晓时玩《GTA6》缓解紧张",
+    "url": "https://www.cnbeta.com.tw/articles/game/1589788.htm",
+    "time": "12-07 23:03",
+    "raw_time": "Mon, 07 Dec 2026 23:03:20 GMT"
+   }
+  ]
+ },
+ {
+  "source": "Solidot",
+  "source_url": "https://www.solidot.org/index.rss",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "solidot",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.1s",
+  "elapsed_seconds": 1.064,
+  "items": [
+   {
+    "title": "日本考虑上调高度专门职在留资格的年收入要求",
+    "url": "https://www.solidot.org/story?sid=86105",
+    "time": "12-07 16:01",
+    "raw_time": "Tue, 08 Dec 2026 00:01:08 +0800"
+   },
+   {
+    "title": "巨细胞病毒感染后会终生留在大脑",
+    "url": "https://www.solidot.org/story?sid=86104",
+    "time": "12-07 15:50",
+    "raw_time": "Mon, 07 Dec 2026 23:50:23 +0800"
+   },
+   {
+    "title": "AI 订阅服务的留存率较低",
+    "url": "https://www.solidot.org/story?sid=86103",
+    "time": "12-07 15:08",
+    "raw_time": "Mon, 07 Dec 2026 23:08:02 +0800"
+   },
+   {
+    "title": "Wireshark 5.0 发布",
+    "url": "https://www.solidot.org/story?sid=86102",
+    "time": "12-07 14:08",
+    "raw_time": "Mon, 07 Dec 2026 22:08:26 +0800"
+   },
+   {
+    "title": "古腾堡项目下线两周后重新上线",
+    "url": "https://www.solidot.org/story?sid=86101",
+    "time": "12-07 10:52",
+    "raw_time": "Mon, 07 Dec 2026 18:52:56 +0800"
+   },
+   {
+    "title": "LibreOffice 过去半年周平均下载量逾百万",
+    "url": "https://www.solidot.org/story?sid=86100",
+    "time": "12-07 10:29",
+    "raw_time": "Mon, 07 Dec 2026 18:29:55 +0800"
+   },
+   {
+    "title": "LG 新能源因勒索软件攻击停产",
+    "url": "https://www.solidot.org/story?sid=86098",
+    "time": "12-07 09:14",
+    "raw_time": "Mon, 07 Dec 2026 17:14:25 +0800"
+   },
+   {
+    "title": "FreeCAD 26.3 发布，将每年发布 3 个版本",
+    "url": "https://www.solidot.org/story?sid=86096",
+    "time": "12-07 07:42",
+    "raw_time": "Mon, 07 Dec 2026 15:42:57 +0800"
+   }
+  ]
+ },
+ {
+  "source": "开源中国",
+  "source_url": "https://www.oschina.net/news/rss",
+  "source_type": "rss",
+  "group": "科技",
+  "platform": "oschina",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "2.4s",
+  "elapsed_seconds": 2.353,
+  "items": [
+   {
+    "title": "Skyeye 云企业级 AI + 零代码智能制造系统 - v4.2.1 发布",
+    "url": "https://www.oschina.net/news/504121",
+    "time": "12-08 01:20",
+    "raw_time": "Tue, 08 Dec 2026 09:20:52 +0800"
+   },
+   {
+    "title": "星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置",
+    "url": "https://www.oschina.net/news/504120",
+    "time": "12-07 16:59",
+    "raw_time": "Tue, 08 Dec 2026 00:59:45 +0800"
+   },
+   {
+    "title": "基于 MobileIMSDK 开源框架，即时通讯产品 RainbowChat v12.2 发布",
+    "url": "https://www.oschina.net/news/504118",
+    "time": "12-07 15:00",
+    "raw_time": "Mon, 07 Dec 2026 23:00:26 +0800"
+   },
+   {
+    "title": "技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌",
+    "url": "https://www.oschina.net/news/504116",
+    "time": "12-07 10:51",
+    "raw_time": "Mon, 07 Dec 2026 18:51:34 +0800"
+   },
+   {
+    "title": "IvorySQL 6.0 发布：15 天跟进 PG 19，实时分析新突破，Oracle 兼容再进阶",
+    "url": "https://www.oschina.net/news/504115",
+    "time": "12-07 09:19",
+    "raw_time": "Mon, 07 Dec 2026 17:19:00 +0800"
+   },
+   {
+    "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+    "url": "https://www.oschina.net/news/504114",
+    "time": "12-07 08:59",
+    "raw_time": "Mon, 07 Dec 2026 16:59:04 +0800"
+   },
+   {
+    "title": "DBCart V5.0.0 多语言跨境商城发布｜一家独立站，经营多个海外市场",
+    "url": "https://www.oschina.net/news/504113",
+    "time": "12-07 08:49",
+    "raw_time": "Mon, 07 Dec 2026 16:49:53 +0800"
+   },
+   {
+    "title": "Linux 5.x 系列内核“退役”，但遗留了两千多个 CVE",
+    "url": "https://www.oschina.net/news/504111/linux-kernel-5-x-eol",
+    "time": "12-07 07:25",
+    "raw_time": "Mon, 07 Dec 2026 15:25:15 +0800"
+   }
+  ]
+ },
+ {
+  "source": "少数派",
+  "source_url": "https://sspai.com/feed",
+  "source_type": "rss",
+  "group": "产品",
+  "platform": "sspai",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.9s",
+  "elapsed_seconds": 0.935,
+  "items": [
+   {
+    "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+    "url": "https://sspai.com/post/120177",
+    "time": "12-08 00:15",
+    "raw_time": "Tue, 08 Dec 2026 08:15:21 +0800"
+   },
+   {
+    "title": "派评 | 近期值得关注的 App",
+    "url": "https://sspai.com/post/120157",
+    "time": "12-07 10:13",
+    "raw_time": "Mon, 07 Dec 2026 18:13:44 +0800"
+   },
+   {
+    "title": "工作多年后，还有必要再读一个硕士吗？",
+    "url": "https://sspai.com/post/120120",
+    "time": "12-07 07:00",
+    "raw_time": "Mon, 07 Dec 2026 15:00:15 +0800"
+   },
+   {
+    "title": "LaunchOS：原生的启动台，给念旧的你",
+    "url": "https://sspai.com/post/103701",
+    "time": "12-07 02:32",
+    "raw_time": "Mon, 07 Dec 2026 10:32:45 +0800"
+   },
+   {
+    "title": "派早报：特斯拉 FSD 在中国落地",
+    "url": "https://sspai.com/post/120108",
+    "time": "12-06 23:28",
+    "raw_time": "Mon, 07 Dec 2026 07:28:19 +0800"
+   },
+   {
+    "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+    "url": "https://sspai.com/post/119330",
+    "time": "12-06 07:16",
+    "raw_time": "Sun, 06 Dec 2026 15:16:26 +0800"
+   },
+   {
+    "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+    "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+    "time": "12-05 09:01",
+    "raw_time": "Sat, 05 Dec 2026 17:01:11 +0800"
+   },
+   {
+    "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+    "url": "https://sspai.com/post/120053",
+    "time": "12-05 07:57",
+    "raw_time": "Sat, 05 Dec 2026 15:57:37 +0800"
+   }
+  ]
+ },
+ {
+  "source": "人人都是产品经理",
+  "source_url": "https://www.woshipm.com/feed",
+  "source_type": "rss",
+  "group": "产品",
+  "platform": "woshipm",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.6s",
+  "elapsed_seconds": 1.602,
+  "items": [
+   {
+    "title": "从选题到早报，我怎么用 Grok Bot 做自媒体",
+    "url": "https://www.woshipm.com/ai/6506717.html",
+    "time": "12-08 01:29",
+    "raw_time": "Tue, 08 Dec 2026 01:29:09 +0000"
+   },
+   {
+    "title": "别再让 AI 直接写文章了！Anthropic 工程师公开 4 步编辑流，附完整提示词",
+    "url": "https://www.woshipm.com/ai/6506706.html",
+    "time": "12-08 01:24",
+    "raw_time": "Tue, 08 Dec 2026 01:24:11 +0000"
+   },
+   {
+    "title": "教你用WorkBuddy部署AI漫剧短剧创作平台",
+    "url": "https://www.woshipm.com/ai/6506704.html",
+    "time": "12-08 01:23",
+    "raw_time": "Tue, 08 Dec 2026 01:23:13 +0000"
+   },
+   {
+    "title": "大 Bench 时代的皇帝新衣",
+    "url": "https://www.woshipm.com/ai/6506607.html",
+    "time": "12-07 09:55",
+    "raw_time": "Mon, 07 Dec 2026 09:55:15 +0000"
+   },
+   {
+    "title": "829 篇人类论文被 AI 挑出反例，图灵奖得主也没躲过",
+    "url": "https://www.woshipm.com/ai/6506596.html",
+    "time": "12-07 09:53",
+    "raw_time": "Mon, 07 Dec 2026 09:53:11 +0000"
+   },
+   {
+    "title": "220万人一个月玩了4800万局，这家印度公司把数学题做成了竞技游戏",
+    "url": "https://www.woshipm.com/chuangye/6506444.html",
+    "time": "12-07 09:37",
+    "raw_time": "Mon, 07 Dec 2026 09:37:10 +0000"
+   },
+   {
+    "title": "a16z领投Pangram五千万美元A轮融资，专门帮内容平台识别AI批量生成的答案",
+    "url": "https://www.woshipm.com/chuangye/6506455.html",
+    "time": "12-07 09:36",
+    "raw_time": "Mon, 07 Dec 2026 09:36:49 +0000"
+   },
+   {
+    "title": "抖音AI兴趣卡来了，体验边刷边玩的互动内容",
+    "url": "https://www.woshipm.com/ai/6506451.html",
+    "time": "12-07 09:36",
+    "raw_time": "Mon, 07 Dec 2026 09:36:02 +0000"
+   }
+  ]
+ },
+ {
+  "source": "小众软件",
+  "source_url": "https://www.appinn.com/feed/",
+  "source_type": "rss",
+  "group": "产品",
+  "platform": "appinn",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.1s",
+  "elapsed_seconds": 1.128,
+  "items": [
+   {
+    "title": "TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7",
+    "url": "https://www.appinn.com/teamviewer-cve-2026-125690/",
+    "time": "12-07 13:50",
+    "raw_time": "Mon, 07 Dec 2026 13:50:29 +0000"
+   },
+   {
+    "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+    "url": "https://www.appinn.com/dew-browser/",
+    "time": "12-07 09:23",
+    "raw_time": "Mon, 07 Dec 2026 09:23:29 +0000"
+   },
+   {
+    "title": "B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停",
+    "url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+    "time": "12-07 08:31",
+    "raw_time": "Mon, 07 Dec 2026 08:31:56 +0000"
+   },
+   {
+    "title": "Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏",
+    "url": "https://www.appinn.com/peanuts-native/",
+    "time": "12-07 07:50",
+    "raw_time": "Mon, 07 Dec 2026 07:50:50 +0000"
+   },
+   {
+    "title": "OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了",
+    "url": "https://www.appinn.com/openssh-post-quantum-mldsa87/",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 05:00:15 +0000"
+   },
+   {
+    "title": "发现频道：10款大家发现的好评软件[2026年第49期]",
+    "url": "https://www.appinn.com/faxian-top10-2649/",
+    "time": "12-07 01:00",
+    "raw_time": "Mon, 07 Dec 2026 01:00:57 +0000"
+   },
+   {
+    "title": "S2Arm – 在安卓手机上，原生运行 Switch 游戏",
+    "url": "https://www.appinn.com/s2arm/",
+    "time": "12-06 08:56",
+    "raw_time": "Sun, 06 Dec 2026 08:56:32 +0000"
+   },
+   {
+    "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
+    "url": "https://www.appinn.com/douyin-cli-47-to-9/",
+    "time": "12-06 08:01",
+    "raw_time": "Sun, 06 Dec 2026 08:01:07 +0000"
+   }
+  ]
+ },
+ {
+  "source": "V2EX 热门",
+  "source_url": "https://www.v2ex.com/api/topics/hot.json",
+  "source_type": "json",
+  "group": "产品",
+  "platform": "v2ex",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.072,
+  "items": [
+   {
+    "title": "[离婚] 第一次有了想法",
+    "url": "https://www.v2ex.com/t/1262723",
+    "time": "12-07 04:27",
+    "raw_time": "1796617652"
+   },
+   {
+    "title": "未来丁克能有出路吗？",
+    "url": "https://www.v2ex.com/t/1262802",
+    "time": "12-07 07:46",
+    "raw_time": "1796629613"
+   },
+   {
+    "title": "送 50 个终身 Pro 码：把村驴家常菜谱做成了小程序「饭喜」，支持按预算一键配菜",
+    "url": "https://www.v2ex.com/t/1262841",
+    "time": "12-07 09:49",
+    "raw_time": "1796636970"
+   },
+   {
+    "title": "分享创造",
+    "url": "https://www.v2ex.com/go/create",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "[HyperAPI 中转站]这周继续送福利，评论留 ID，领取$15 体验额度",
+    "url": "https://www.v2ex.com/t/1262643",
+    "time": "12-07 02:00",
+    "raw_time": "1796608823"
+   },
+   {
+    "title": "短剧太上头了，有没有爽剧推荐",
+    "url": "https://www.v2ex.com/t/1262667",
+    "time": "12-07 02:30",
+    "raw_time": "1796610627"
+   },
+   {
+    "title": "开发了一个网站，真实订阅付费率只有 2%左右正常吗？",
+    "url": "https://www.v2ex.com/t/1262664",
+    "time": "12-07 02:28",
+    "raw_time": "1796610506"
+   },
+   {
+    "title": "大家有给孩子买安全座椅吗？求推荐？",
+    "url": "https://www.v2ex.com/t/1262729",
+    "time": "12-07 04:42",
+    "raw_time": "1796618572"
+   }
+  ]
+ },
+ {
+  "source": "HelloGitHub",
+  "source_url": "https://hellogithub.com/rss",
+  "source_type": "rss",
+  "group": "产品",
+  "platform": "hellogithub",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.1s",
+  "elapsed_seconds": 1.065,
+  "items": [
+   {
+    "title": "HelloGitHub 第 128 期",
+    "url": "https://hellogithub.com/periodical/volume/128",
+    "time": "11-27 00:11",
+    "raw_time": "Fri, 27 Nov 2026 08:11:37 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 127 期",
+    "url": "https://hellogithub.com/periodical/volume/127",
+    "time": "10-28 00:06",
+    "raw_time": "Wed, 28 Oct 2026 08:06:20 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 126 期",
+    "url": "https://hellogithub.com/periodical/volume/126",
+    "time": "09-28 00:05",
+    "raw_time": "Mon, 28 Sep 2026 08:05:08 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 125 期",
+    "url": "https://hellogithub.com/periodical/volume/125",
+    "time": "08-28 00:14",
+    "raw_time": "Fri, 28 Aug 2026 08:14:02 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 124 期",
+    "url": "https://hellogithub.com/periodical/volume/124",
+    "time": "07-28 00:10",
+    "raw_time": "Tue, 28 Jul 2026 08:10:05 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 123 期",
+    "url": "https://hellogithub.com/periodical/volume/123",
+    "time": "06-29 00:10",
+    "raw_time": "Mon, 29 Jun 2026 08:10:22 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 122 期",
+    "url": "https://hellogithub.com/periodical/volume/122",
+    "time": "05-28 00:07",
+    "raw_time": "Thu, 28 May 2026 08:07:51 +0800"
+   },
+   {
+    "title": "HelloGitHub 第 121 期",
+    "url": "https://hellogithub.com/periodical/volume/121",
+    "time": "04-28 00:05",
+    "raw_time": "Tue, 28 Apr 2026 08:05:57 +0800"
+   }
+  ]
+ },
+ {
+  "source": "HN 中文",
+  "source_url": "https://hn.buzzing.cc/feed.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "hackernews",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.2s",
+  "elapsed_seconds": 0.165,
+  "items": [
+   {
+    "title": "GitHub Actions 服务中断",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "time": "12-08 01:33",
+    "raw_time": "2026-12-08T01:33:35.395Z"
+   },
+   {
+    "title": "Show HN: 我在一件3美元的衬衫上发现了一个失效的 Microsoft 网址，并注册了它",
+    "url": "https://defyallchallenges.com/",
+    "time": "12-08 01:17",
+    "raw_time": "2026-12-08T01:17:35.194Z"
+   },
+   {
+    "title": "Linux 内核存在 21 年的漏洞，可通过构造的 IPv6 数据包绕过防火墙",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "time": "12-07 23:41",
+    "raw_time": "2026-12-07T23:41:28.155Z"
+   },
+   {
+    "title": "Ask HN: AI“技能”是否无关紧要？",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "time": "12-07 23:41",
+    "raw_time": "2026-12-07T23:41:28.151Z"
+   },
+   {
+    "title": "自 Linux 内核 4.11 起，非特权用户可劫持 TCP 端口",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "time": "12-07 22:05",
+    "raw_time": "2026-12-07T22:05:55.216Z"
+   },
+   {
+    "title": "Cohere Transcribe 2：开放权重语音识别",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "time": "12-07 21:33",
+    "raw_time": "2026-12-07T21:33:39.335Z"
+   },
+   {
+    "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "time": "12-07 21:17",
+    "raw_time": "2026-12-07T21:17:42.000Z"
+   },
+   {
+    "title": "Ask HN: 学习是在浪费时间吗？",
+    "url": "https://news.ycombinator.com/item?id=50797973",
+    "time": "12-07 21:17",
+    "raw_time": "2026-12-07T21:17:41.996Z"
+   }
+  ]
+ },
+ {
+  "source": "Product Hunt 中文",
+  "source_url": "https://ph.buzzing.cc/feed.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "producthunt",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.2s",
+  "elapsed_seconds": 0.175,
+  "items": [
+   {
+    "title": "Motn 2.0 - 在 Claude 和 ChatGPT 中制作视频广告，并在画布上编辑",
+    "url": "https://www.producthunt.com/r/VZPSNICIAKE53Z",
+    "time": "12-07 18:53",
+    "raw_time": "2026-12-07T18:53:37.863Z"
+   },
+   {
+    "title": "Human Context MCP - Socialprofiler 为每位联系人提供洞察与破冰话题",
+    "url": "https://www.producthunt.com/r/E43OCWRSEMP5NI",
+    "time": "12-07 15:09",
+    "raw_time": "2026-12-07T15:09:43.770Z"
+   },
+   {
+    "title": "OpenPencil - 开源、可自行托管的 Figma 兼容设计工作空间",
+    "url": "https://www.producthunt.com/r/3RMNI2CHH4HEKZ",
+    "time": "12-07 12:29",
+    "raw_time": "2026-12-07T12:29:47.934Z"
+   },
+   {
+    "title": "Gemini 4 Live & Live Translate - 更快的实时语音 AI 和支持 70 多种语言的语音翻译",
+    "url": "https://www.producthunt.com/r/ZDXAUDWZT7OAIJ",
+    "time": "12-07 12:29",
+    "raw_time": "2026-12-07T12:29:47.931Z"
+   },
+   {
+    "title": "axel.md - 专为 Rex 设计的终端代理编排",
+    "url": "https://www.producthunt.com/r/7QBNO4SPNFWPBT",
+    "time": "12-07 11:25",
+    "raw_time": "2026-12-07T11:25:38.573Z"
+   },
+   {
+    "title": "Featurebase - 所有面向客户的工具，尽在一处",
+    "url": "https://www.producthunt.com/r/G2VXGOS5L3NIUJ",
+    "time": "12-07 09:02",
+    "raw_time": "2026-12-07T09:02:00.835Z"
+   },
+   {
+    "title": "dl.new - 为你的编程代理提供统一费用的路由器",
+    "url": "https://www.producthunt.com/r/LD4JODPPDPTXUL",
+    "time": "12-07 08:13",
+    "raw_time": "2026-12-07T08:13:23.666Z"
+   },
+   {
+    "title": "Where Did I Go? Travel Recap - 你的照片早已记录你去过的每一个国家",
+    "url": "https://www.producthunt.com/r/K2NFTJIK2RZRDW",
+    "time": "12-07 08:13",
+    "raw_time": "2026-12-07T08:13:23.662Z"
+   }
+  ]
+ },
+ {
+  "source": "BestBlogs",
+  "source_url": "https://www.bestblogs.dev/en/feeds/rss",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "bestblogs",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.401,
+  "items": [
+   {
+    "title": "曾名 Coda 的 Superhuman Docs 与 Notion：哪个更好？[2026] | Zapier",
+    "url": "https://www.bestblogs.dev/en/article/f5b0d309f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "11-10 05:00",
+    "raw_time": "Wed, 10 Nov 2027 05:00:00 GMT"
+   },
+   {
+    "title": "Ben Horowitz: DeepMind 团队发明自我改进 AI 后，选择暂缓推进",
+    "url": "https://www.bestblogs.dev/en/status/2130079424192409683?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 23:18",
+    "raw_time": "Mon, 07 Dec 2026 23:18:04 GMT"
+   },
+   {
+    "title": "2017 年 NBA 总决赛前瞻：勇士 vs. 骑士，第三次对决",
+    "url": "https://www.bestblogs.dev/en/article/af41bcf97b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 22:59",
+    "raw_time": "Mon, 07 Dec 2026 22:59:28 GMT"
+   },
+   {
+    "title": "如何为一位患者打造一座工厂——Multiply Labs 的 Fred Parietti｜Latent Space",
+    "url": "https://www.bestblogs.dev/en/article/f314505e85?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 22:44",
+    "raw_time": "Mon, 07 Dec 2026 22:44:03 GMT"
+   },
+   {
+    "title": "ICYMI：最佳对决分析",
+    "url": "https://www.bestblogs.dev/en/status/2130070631660085659?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 22:43",
+    "raw_time": "Mon, 07 Dec 2026 22:43:08 GMT"
+   },
+   {
+    "title": "SaaS 产品设计案例研究——AmpliFlow（QMS 与流程管理）",
+    "url": "https://www.bestblogs.dev/en/article/1bfa9dbc14?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 22:41",
+    "raw_time": "Mon, 07 Dec 2026 22:41:10 GMT"
+   },
+   {
+    "title": "意甲第 14 轮全部进球集锦",
+    "url": "https://www.bestblogs.dev/en/video/ef5231374?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 22:30",
+    "raw_time": "Mon, 07 Dec 2026 22:30:01 GMT"
+   },
+   {
+    "title": "Neon 代码暴涨：从 800 行增至 61，000 行",
+    "url": "https://www.bestblogs.dev/en/status/2130066901783236650?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "time": "12-07 22:28",
+    "raw_time": "Mon, 07 Dec 2026 22:28:18 GMT"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 联合早报",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=zaobao",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "zaobao",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.363,
+  "items": [
+   {
+    "title": "美民调：仅11%选民支持出兵保卫台湾",
+    "url": "https://www.zaochenbao.com/news/taiwan/202612/0886905.html",
+    "time": "12-08 09:30",
+    "raw_time": "2026-12-08 09:30:09"
+   },
+   {
+    "title": "评论：中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律",
+    "url": "https://www.zaochenbao.com/news/opinion/202612/0886904.html",
+    "time": "12-08 09:15",
+    "raw_time": "2026-12-08 09:15:25"
+   },
+   {
+    "title": "陈茂波：香港今年经济增速可达4.8% 明年前景正面",
+    "url": "https://www.zaochenbao.com/news/opinion/202612/0886903.html",
+    "time": "12-08 09:15",
+    "raw_time": "2026-12-08 09:15:21"
+   },
+   {
+    "title": "Page Not Found<link rel=＂stylesheet＂ href=＂https://dss0.zbst",
+    "url": "https://www.zaochenbao.com/news/world/202612/0886902.html",
+    "time": "12-08 08:40",
+    "raw_time": "2026-12-08 08:40:19"
+   },
+   {
+    "title": "时隔逾年 法国外长巴罗再次访华",
+    "url": "https://www.zaochenbao.com/news/china/202612/0886901.html",
+    "time": "12-08 08:40",
+    "raw_time": "2026-12-08 08:40:15"
+   },
+   {
+    "title": "俄联邦安全会议秘书绍伊古赴华出席会议",
+    "url": "https://www.zaochenbao.com/news/china/202612/0886900.html",
+    "time": "12-08 08:40",
+    "raw_time": "2026-12-08 08:40:12"
+   },
+   {
+    "title": "黄宇翔：“十二月党争”决定国民党命运",
+    "url": "https://www.zaochenbao.com/news/opinion/202612/0886899.html",
+    "time": "12-08 08:10",
+    "raw_time": "2026-12-08 08:10:56"
+   },
+   {
+    "title": "刘学敏：台湾10年能源试错是民粹自毁长城教训",
+    "url": "https://www.zaochenbao.com/news/opinion/202612/0886898.html",
+    "time": "12-08 08:10",
+    "raw_time": "2026-12-08 08:10:52"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 酷安",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=coolapk",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "coolapk",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.5s",
+  "elapsed_seconds": 0.534,
+  "items": [
+   {
+    "title": "咸鱼买账号，现在直接给我锁了，估计是准备敲诈我钱，这个去小米售后可以解开吗？",
+    "url": "https://www.coolapk.com/feed/75480956",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "OriginOS 7 给我的感觉不是功能变多了，而是把截屏、卡包、日历、文件、通知、录音等等这些日常能力串了起来，生活里很多事都能通过小 V 一句话推进。大家感受一下！",
+    "url": "https://www.coolapk.com/feed/73785409",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "听说澎湃OS4这一波真的起来了，想入手18了，怎么说#HyperOS4# #小米18#",
+    "url": "https://www.coolapk.com/feed/75473880",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "酷友们，如果有这样一台手机：",
+    "url": "https://www.coolapk.com/feed/75481616",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "卢伟冰：手机价格还会继续上涨，内存涨价远未结束",
+    "url": "https://www.coolapk.com/feed/75471688",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "小米18手感预热：72mm 宽度 / 50:50配重",
+    "url": "https://www.coolapk.com/feed/75472685",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "质检报告图片是苹果 17pro？我拍的是 17，不会发个 17pro 吧？",
+    "url": "https://www.coolapk.com/feed/75483019",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "拍拍二手4499的17到祸了[流汗滑稽]",
+    "url": "https://www.coolapk.com/feed/75474446",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow MKTNews 快讯",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=mktnews-flash",
+  "source_type": "json",
+  "group": "财经",
+  "platform": "mktnews",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.36,
+  "items": [
+   {
+    "title": "Chinese Foreign Ministry's Asian Affairs chief meets Brunei's new ambassador to China",
+    "url": "https://mktnews.net/flashDetail.html?id=01a25355-cee0-7bbc-adcb-dd78e917d417",
+    "time": "12-08 01:47",
+    "raw_time": "2026-12-08T01:47:41.000Z"
+   },
+   {
+    "title": "SK Hynix may rethink next-generation HBM design",
+    "url": "https://mktnews.net/flashDetail.html?id=01a25354-dcb9-7bbc-adcb-d02b48c20d0f",
+    "time": "12-08 01:46",
+    "raw_time": "2026-12-08T01:46:40.000Z"
+   },
+   {
+    "title": "LG Energy Solution expects to restart all battery plants by Wednesday",
+    "url": "https://mktnews.net/flashDetail.html?id=01a25353-6e96-7bbc-adcb-c2a7fbbc0fec",
+    "time": "12-08 01:45",
+    "raw_time": "2026-12-08T01:45:06.000Z"
+   },
+   {
+    "title": "Japan's 30-year government bond yield fell 6 bps to 3.920%.",
+    "url": "https://mktnews.net/flashDetail.html?id=01a2534f-c1c0-7bbc-adcb-aba0ecbef865",
+    "time": "12-08 01:41",
+    "raw_time": "2026-12-08T01:41:05.000Z"
+   },
+   {
+    "title": "China's most-active iron ore futures contract fell 2.00% to 637 yuan/mt.",
+    "url": "https://mktnews.net/flashDetail.html?id=01a2534a-7a9a-7bbc-adcb-779dff931e96",
+    "time": "12-08 01:35",
+    "raw_time": "2026-12-08T01:35:19.000Z"
+   },
+   {
+    "title": "Where to park cash? Tracking wealth-management yields",
+    "url": "https://mktnews.net/flashDetail.html?id=01a25347-5246-7bbc-adcb-59f48a348f2c",
+    "time": "12-08 01:31",
+    "raw_time": "2026-12-08T01:31:52.000Z"
+   },
+   {
+    "title": "OCBC: AUD remains vulnerable but has room to rebound; focus on RBA decision",
+    "url": "https://mktnews.net/flashDetail.html?id=01a25342-f513-7bbc-adcb-20b307b41ec0",
+    "time": "12-08 01:27",
+    "raw_time": "2026-12-08T01:27:06.000Z"
+   },
+   {
+    "title": "Meta Drops Data Center NDAs",
+    "url": "https://mktnews.net/flashDetail.html?id=01a2533d-feeb-7bbc-adca-fe9d0a1d70d2",
+    "time": "12-08 01:21",
+    "raw_time": "2026-12-08T01:21:41.000Z"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 懂球帝",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=dongqiudi",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "dongqiudi",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.418,
+  "items": [
+   {
+    "title": "德天空：霍村冬窗愿意3000万出售阿斯拉尼，目前未收到报价",
+    "url": "https://www.dongqiudi.com/article/6740486",
+    "time": "12-08 09:45",
+    "raw_time": "2026-12-08 09:45:07"
+   },
+   {
+    "title": "英媒：曼城老板必须被逐出英格兰足球",
+    "url": "https://www.dongqiudi.com/article/6740484",
+    "time": "12-08 09:44",
+    "raw_time": "2026-12-08 09:44:30"
+   },
+   {
+    "title": "环球体育：弗拉门戈继续领跑CBF排名，帕尔梅拉斯升至第二",
+    "url": "https://www.dongqiudi.com/article/6740479",
+    "time": "12-08 09:42",
+    "raw_time": "2026-12-08 09:42:34"
+   },
+   {
+    "title": "梅西：阅读比赛的能力是天生的，我一直都拥有这种能力",
+    "url": "https://www.dongqiudi.com/article/6740475",
+    "time": "12-08 09:39",
+    "raw_time": "2026-12-08 09:39:56"
+   },
+   {
+    "title": "大连企业抢注“莎啦啦”商标，业内人士：单独申请恐难获准",
+    "url": "https://www.dongqiudi.com/article/6740473",
+    "time": "12-08 09:39",
+    "raw_time": "2026-12-08 09:39:42"
+   },
+   {
+    "title": "梅西：2026年身心俱疲，想好好休息一下",
+    "url": "https://www.dongqiudi.com/article/6740472",
+    "time": "12-08 09:39",
+    "raw_time": "2026-12-08 09:39:30"
+   },
+   {
+    "title": "德天空：多特原打算数百万欧出售雷贾尼，他受伤影响冬窗引援",
+    "url": "https://www.dongqiudi.com/article/6740469",
+    "time": "12-08 09:35",
+    "raw_time": "2026-12-08 09:35:52"
+   },
+   {
+    "title": "人物志：阿斯顿维拉中场格雷茨卡，疫情先捐100万欧元",
+    "url": "https://www.dongqiudi.com/article/6740459",
+    "time": "12-08 09:27",
+    "raw_time": "2026-12-08 09:27:56"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 卫星通讯社",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=sputniknewscn",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "sputniknewscn",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.3s",
+  "elapsed_seconds": 0.349,
+  "items": [
+   {
+    "title": "日本关西经济界访华团将于20日前往北京",
+    "url": "https://sputniknews.cn/20261208/1074527056.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "乌媒：美国在与欧洲和基辅的会谈中提出了通话记录问题震惊各方",
+    "url": "https://sputniknews.cn/20261208/1074526892.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "俄新车销量前15名中中国品牌占比超30%",
+    "url": "https://sputniknews.cn/20261208/1074526773.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特朗普：若泽连斯基结束乌克兰冲突，他会邀请其参加G20峰会",
+    "url": "https://sputniknews.cn/20261208/1074526663.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "五角大楼官员出席中国航展，旨在支持两军沟通",
+    "url": "https://sputniknews.cn/20261208/1074526557.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "美政府停摆迫在眉睫，两党拨款谈判仅剩数日",
+    "url": "https://sputniknews.cn/20261208/1074526445.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "日媒：日本2027年度防卫费或首超10万亿日元创新高",
+    "url": "https://sputniknews.cn/20261208/1074526333.html",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "英国绿党成员提议停止向基辅提供武器",
+    "url": "https://sputniknews.cn/20261208/1074526215.html",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 远景论坛 Win11",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=pcbeta-windows11",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "pcbeta",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "2.9s",
+  "elapsed_seconds": 2.888,
+  "items": [
+   {
+    "title": "关于惠普笔记本键盘按键的问题",
+    "url": "https://bbs.pcbeta.com/viewthread-2085987-1-1.html",
+    "time": "12-01 05:46",
+    "raw_time": "Tue, 01 Dec 2026 05:46:43 +0000"
+   },
+   {
+    "title": "有没有ARM版本的LTSC包",
+    "url": "https://bbs.pcbeta.com/viewthread-2085985-1-1.html",
+    "time": "12-01 05:04",
+    "raw_time": "Tue, 01 Dec 2026 05:04:11 +0000"
+   },
+   {
+    "title": "我有两台HKC27的显示器，想买一条一托二的电源线，有推荐的吗",
+    "url": "https://bbs.pcbeta.com/viewthread-2085984-1-1.html",
+    "time": "12-01 04:50",
+    "raw_time": "Tue, 01 Dec 2026 04:50:17 +0000"
+   },
+   {
+    "title": "UU会员也终于来了",
+    "url": "https://bbs.pcbeta.com/viewthread-2085982-1-1.html",
+    "time": "12-01 04:47",
+    "raw_time": "Tue, 01 Dec 2026 04:47:37 +0000"
+   },
+   {
+    "title": "【提个醒】2028年前不要再购置Windows系统的新电脑了",
+    "url": "https://bbs.pcbeta.com/viewthread-2085974-1-1.html",
+    "time": "12-01 03:54",
+    "raw_time": "Tue, 01 Dec 2026 03:54:05 +0000"
+   },
+   {
+    "title": "windows 11 开始菜单大小选项",
+    "url": "https://bbs.pcbeta.com/viewthread-2085966-1-1.html",
+    "time": "12-01 02:43",
+    "raw_time": "Tue, 01 Dec 2026 02:43:20 +0000"
+   },
+   {
+    "title": "NVIDIA RTX Spark 电脑系统初始化前备份",
+    "url": "https://bbs.pcbeta.com/viewthread-2085968-1-1.html",
+    "time": "12-01 02:40",
+    "raw_time": "Tue, 01 Dec 2026 02:40:10 +0000"
+   },
+   {
+    "title": "[240+项 深度优化][纯净版无精简]简体中文 Windows11 IOT 企业版 LTSC 24H2_26100.9974",
+    "url": "https://bbs.pcbeta.com/viewthread-2085961-1-1.html",
+    "time": "12-01 01:55",
+    "raw_time": "Tue, 01 Dec 2026 01:55:41 +0000"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 雪球 热门股票",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=xueqiu-hotstock",
+  "source_type": "json",
+  "group": "财经",
+  "platform": "xueqiu",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.375,
+  "items": [
+   {
+    "title": "中际旭创",
+    "url": "https://xueqiu.com/s/SZ300308",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "九阳股份",
+    "url": "https://xueqiu.com/s/SZ002242",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "华胜天成",
+    "url": "https://xueqiu.com/s/SH600410",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "Anthropic",
+    "url": "https://xueqiu.com/s/ANT",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "伊利股份",
+    "url": "https://xueqiu.com/s/SH600887",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 格隆汇",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=gelonghui",
+  "source_type": "json",
+  "group": "财经",
+  "platform": "gelonghui",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.363,
+  "items": [
+   {
+    "title": "研报掘金丨大华继显首予绿城管理“买入”评级  看好“828政策”下代建龙头结构性机遇",
+    "url": "https://www.gelonghui.com/news/5372561",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "港股异动丨中资券商股短线拉升，广发证券、申万宏源涨超2%",
+    "url": "https://www.gelonghui.com/news/5372560",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "雅生活服务(03319.HK)12月8日起停牌  待刊发公司内幕消息",
+    "url": "https://www.gelonghui.com/news/5372559",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "联想集团有望短期内将净利率提升至5%以上",
+    "url": "https://www.gelonghui.com/news/5372558",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "A股早评：三大指数小幅低开，量子科技、网络安全板块回调",
+    "url": "https://www.gelonghui.com/news/5372557",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "港股早评：三大指数高开，科网股普涨，生物医药股、机器人概念股活跃",
+    "url": "https://www.gelonghui.com/news/5372556",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "佛燃能源(002911.SZ)：截至11月30日公司股东人数为1.97万余户",
+    "url": "https://www.gelonghui.com/news/5372555",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "麦格米特(002851.SZ)：截至11月30日公司股东人数为113000+",
+    "url": "https://www.gelonghui.com/news/5372554",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 法布财经 快讯",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=fastbull-express",
+  "source_type": "json",
+  "group": "财经",
+  "platform": "fastbull",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.371,
+  "items": [
+   {
+    "title": "日本40年期国债收益率下跌6.5个基点，至4.105%。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374239_1_1",
+    "time": "12-08 01:50",
+    "raw_time": "1796694654963"
+   },
+   {
+    "title": "铂主力合约日内跌超2.00%，现报332.55元/克。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374238_1_1",
+    "time": "12-08 01:46",
+    "raw_time": "1796694385850"
+   },
+   {
+    "title": "日本30年期国债收益率下跌6.0个基点，至3.920%。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374234_1_1",
+    "time": "12-08 01:41",
+    "raw_time": "1796694066007"
+   },
+   {
+    "title": "铁矿石主力合约日内下跌2.00%，现报637.00元/吨。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374230_1_1",
+    "time": "12-08 01:35",
+    "raw_time": "1796693719526"
+   },
+   {
+    "title": "乙二醇主力合约日内走低2.00%，现报5206.00元/吨。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374223_1_1",
+    "time": "12-08 01:30",
+    "raw_time": "1796693435297"
+   },
+   {
+    "title": "Trump Media股价创历史收盘新低，因比特币下跌触发保证金追缴。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374222_101_1",
+    "time": "12-08 01:29",
+    "raw_time": "1796693378031"
+   },
+   {
+    "title": "日本财务大臣片山皋月：过去有许多案例，外汇特别账户的盈余被全额动用。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374215_1_1",
+    "time": "12-08 01:24",
+    "raw_time": "1796693095951"
+   },
+   {
+    "title": "中国央行今日进行1,855亿元人民币隔夜逆回购操作，操作利率为1.25%。",
+    "url": "https://www.fastbull.com/cn/fastshort/4374214_204_1",
+    "time": "12-08 01:22",
+    "raw_time": "1796692945759"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow Github Today",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=github-trending-today",
+  "source_type": "json",
+  "group": "海外",
+  "platform": "github",
+  "lang": "zh",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.362,
+  "items": [
+   {
+    "title": "RinDig /      icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "Niko1221 /      Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "bitcoin /      bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "thesysdev /      openui",
+    "url": "https://github.com/thesysdev/openui",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "Infisical /      infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "jesdga95 /      basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "magnitudedev /      magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "unslothai /      unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/feed/",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "techcrunch",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.0s",
+  "elapsed_seconds": 0.039,
+  "items": [
+   {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "time": "12-07 23:21",
+    "raw_time": "Mon, 07 Dec 2026 23:21:34 +0000"
+   },
+   {
+    "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "time": "12-07 21:52",
+    "raw_time": "Mon, 07 Dec 2026 21:52:18 +0000"
+   },
+   {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "time": "12-07 21:23",
+    "raw_time": "Mon, 07 Dec 2026 21:23:35 +0000"
+   },
+   {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "time": "12-07 20:00",
+    "raw_time": "Mon, 07 Dec 2026 20:00:00 +0000"
+   },
+   {
+    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+    "time": "12-07 19:56",
+    "raw_time": "Mon, 07 Dec 2026 19:56:22 +0000"
+   },
+   {
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+    "time": "12-07 18:39",
+    "raw_time": "Mon, 07 Dec 2026 18:39:09 +0000"
+   },
+   {
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "time": "12-07 18:37",
+    "raw_time": "Mon, 07 Dec 2026 18:37:57 +0000"
+   },
+   {
+    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+    "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "time": "12-07 17:00",
+    "raw_time": "Mon, 07 Dec 2026 17:00:03 +0000"
+   }
+  ]
+ },
+ {
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/rss/index.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "theverge",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.071,
+  "items": [
+   {
+    "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+    "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+    "time": "12-08 00:48",
+    "raw_time": "2026-12-07T19:48:59-05:00"
+   },
+   {
+    "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+    "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+    "time": "12-07 23:53",
+    "raw_time": "2026-12-07T18:53:58-05:00"
+   },
+   {
+    "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+    "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+    "time": "12-07 23:46",
+    "raw_time": "2026-12-07T18:46:01-05:00"
+   },
+   {
+    "title": "The Verge’s 2026 fitness and wellness gift guide",
+    "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+    "time": "12-07 22:04",
+    "raw_time": "2026-12-07T17:04:32-05:00"
+   },
+   {
+    "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+    "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+    "time": "12-07 21:27",
+    "raw_time": "2026-12-07T16:27:55-05:00"
+   },
+   {
+    "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+    "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+    "time": "12-07 22:00",
+    "raw_time": "2026-12-07T17:00:14-05:00"
+   },
+   {
+    "title": "Amazon’s Echo Time is back down to its Black Friday price",
+    "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+    "time": "12-07 20:22",
+    "raw_time": "2026-12-07T15:22:14-05:00"
+   },
+   {
+    "title": "Kindle books are getting author commentaries",
+    "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+    "time": "12-07 19:58",
+    "raw_time": "2026-12-07T14:58:19-05:00"
+   }
+  ]
+ },
+ {
+  "source": "Ars Technica",
+  "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "arstechnica",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.095,
+  "items": [
+   {
+    "title": "Recovered files expose years of bar exam tampering in Arkansas",
+    "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+    "time": "12-07 22:30",
+    "raw_time": "Mon, 07 Dec 2026 22:30:19 +0000"
+   },
+   {
+    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+    "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+    "time": "12-07 22:07",
+    "raw_time": "Mon, 07 Dec 2026 22:07:54 +0000"
+   },
+   {
+    "title": "California orders wireless carriers to publish accurate signal strength maps",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+    "time": "12-07 21:41",
+    "raw_time": "Mon, 07 Dec 2026 21:41:12 +0000"
+   },
+   {
+    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+    "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+    "time": "12-07 19:02",
+    "raw_time": "Mon, 07 Dec 2026 19:02:43 +0000"
+   },
+   {
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "time": "12-07 17:52",
+    "raw_time": "Mon, 07 Dec 2026 17:52:54 +0000"
+   },
+   {
+    "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+    "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+    "time": "12-07 17:17",
+    "raw_time": "Mon, 07 Dec 2026 17:17:43 +0000"
+   },
+   {
+    "title": "Ars Live: How to make sure AI benefits society",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "time": "12-07 16:00",
+    "raw_time": "Mon, 07 Dec 2026 16:00:39 +0000"
+   },
+   {
+    "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+    "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+    "time": "12-07 15:15",
+    "raw_time": "Mon, 07 Dec 2026 15:15:45 +0000"
+   }
+  ]
+ },
+ {
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/feed/",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "mittr",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.2s",
+  "elapsed_seconds": 0.211,
+  "items": [
+   {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "time": "12-07 18:28",
+    "raw_time": "Mon, 07 Dec 2026 18:28:21 +0000"
+   },
+   {
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "time": "12-07 13:10",
+    "raw_time": "Mon, 07 Dec 2026 13:10:00 +0000"
+   },
+   {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "time": "12-07 11:21",
+    "raw_time": "Mon, 07 Dec 2026 11:21:08 +0000"
+   },
+   {
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "time": "12-04 13:10",
+    "raw_time": "Fri, 04 Dec 2026 13:10:00 +0000"
+   },
+   {
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "time": "12-04 10:00",
+    "raw_time": "Fri, 04 Dec 2026 10:00:00 +0000"
+   },
+   {
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "time": "12-04 10:00",
+    "raw_time": "Fri, 04 Dec 2026 10:00:00 +0000"
+   },
+   {
+    "title": "Rethinking governance for AI at scale",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "time": "12-03 14:00",
+    "raw_time": "Thu, 03 Dec 2026 14:00:00 +0000"
+   },
+   {
+    "title": "Building for two complementary modes of AI work",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "time": "12-03 14:00",
+    "raw_time": "Thu, 03 Dec 2026 14:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "source": "BBC Technology",
+  "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "bbc",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.2s",
+  "elapsed_seconds": 0.214,
+  "items": [
+   {
+    "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+    "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+    "time": "12-08 01:09",
+    "raw_time": "Tue, 08 Dec 2026 01:09:29 GMT"
+   },
+   {
+    "title": "Seven key questions about the UK's social media ban for under-16s",
+    "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+    "time": "12-07 22:30",
+    "raw_time": "Mon, 07 Dec 2026 22:30:14 GMT"
+   },
+   {
+    "title": "UK social media ban for under-16s to start on 26 May",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+    "time": "12-07 22:30",
+    "raw_time": "Mon, 07 Dec 2026 22:30:03 GMT"
+   },
+   {
+    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+    "time": "12-07 21:16",
+    "raw_time": "Mon, 07 Dec 2026 21:16:30 GMT"
+   },
+   {
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "time": "12-07 10:47",
+    "raw_time": "Mon, 07 Dec 2026 10:47:52 GMT"
+   },
+   {
+    "title": "India wants to be a chip powerhouse. What's standing in its way?",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+    "time": "12-07 00:28",
+    "raw_time": "Mon, 07 Dec 2026 00:28:13 GMT"
+   },
+   {
+    "title": "Hits, misses and hidden gems - the games that made 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+    "time": "12-06 10:17",
+    "raw_time": "Sun, 06 Dec 2026 10:17:43 GMT"
+   },
+   {
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "time": "12-05 20:56",
+    "raw_time": "Sat, 05 Dec 2026 20:56:26 GMT"
+   }
+  ]
+ },
+ {
+  "source": "Wired",
+  "source_url": "https://www.wired.com/feed/rss",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "wired",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.136,
+  "items": [
+   {
+    "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+    "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+    "time": "12-08 00:15",
+    "raw_time": "Tue, 08 Dec 2026 00:15:08 +0000"
+   },
+   {
+    "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
+    "url": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
+    "time": "12-07 22:01",
+    "raw_time": "Mon, 07 Dec 2026 22:01:05 +0000"
+   },
+   {
+    "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
+    "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+    "time": "12-07 21:50",
+    "raw_time": "Mon, 07 Dec 2026 21:50:54 +0000"
+   },
+   {
+    "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+    "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+    "time": "12-07 19:39",
+    "raw_time": "Mon, 07 Dec 2026 19:39:53 +0000"
+   },
+   {
+    "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+    "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+    "time": "12-07 12:00",
+    "raw_time": "Mon, 07 Dec 2026 12:00:00 +0000"
+   },
+   {
+    "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+    "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+    "time": "12-07 11:30",
+    "raw_time": "Mon, 07 Dec 2026 11:30:00 +0000"
+   },
+   {
+    "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+    "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+    "time": "12-07 11:30",
+    "raw_time": "Mon, 07 Dec 2026 11:30:00 +0000"
+   },
+   {
+    "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+    "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+    "time": "12-07 11:00",
+    "raw_time": "Mon, 07 Dec 2026 11:00:00 +0000"
+   }
+  ]
+ },
+ {
+  "source": "The Information",
+  "source_url": "https://www.theinformation.com/feed",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "theinformation",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.081,
+  "items": [
+   {
+    "title": "SpaceX-Tesla and the Challenges of Overvalued-Company Math",
+    "url": "https://www.theinformation.com/articles/spacex-tesla-challenges-overvalued-company-math",
+    "time": "12-08 01:12",
+    "raw_time": "2026-12-08T01:12:03Z"
+   },
+   {
+    "title": "Kalshi Asks Supreme Court to Delay Review of Prediction Markets Case",
+    "url": "https://www.theinformation.com/briefings/kalshi-asks-supreme-court-delay-review-prediction-markets-case",
+    "time": "12-07 22:29",
+    "raw_time": "2026-12-07T22:29:37Z"
+   },
+   {
+    "title": "JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents",
+    "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+    "time": "12-07 20:40",
+    "raw_time": "2026-12-07T20:40:05Z"
+   },
+   {
+    "title": "CoreWeave Sells $3.7 Billion in Equity, Collects $1.5 Billion in Added Customer Prepayments",
+    "url": "https://www.theinformation.com/briefings/coreweave-sells-3-7-billion-equity-collects-1-5-billion-added-customer-prepayments-lock-2027-funding-needs",
+    "time": "12-07 21:04",
+    "raw_time": "2026-12-07T21:04:27Z"
+   },
+   {
+    "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research",
+    "url": "https://www.theinformation.com/articles/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research",
+    "time": "12-07 19:50",
+    "raw_time": "2026-12-07T19:50:43Z"
+   },
+   {
+    "title": "NY Times Co. to Buy Letterboxd Film Site for $330 Million",
+    "url": "https://www.theinformation.com/briefings/ny-times-co-buy-letterboxd-film-site-330-million",
+    "time": "12-07 14:07",
+    "raw_time": "2026-12-07T14:07:32Z"
+   },
+   {
+    "title": "White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals",
+    "url": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
+    "time": "12-07 17:06",
+    "raw_time": "2026-12-07T17:06:57Z"
+   },
+   {
+    "title": "SpaceX and Tesla Call Off Merger Talks",
+    "url": "https://www.theinformation.com/briefings/spacex-tesla-call-merger-talks",
+    "time": "12-07 17:37",
+    "raw_time": "2026-12-07T17:37:04Z"
+   }
+  ]
+ },
+ {
+  "source": "Lobsters",
+  "source_url": "https://lobste.rs/rss",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "lobsters",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.3s",
+  "elapsed_seconds": 0.33,
+  "items": [
+   {
+    "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+    "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+    "time": "12-07 13:32",
+    "raw_time": "Mon, 07 Dec 2026 07:32:28 -0600"
+   },
+   {
+    "title": "The Tech Stack for My First Book",
+    "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+    "time": "12-07 15:58",
+    "raw_time": "Mon, 07 Dec 2026 09:58:54 -0600"
+   },
+   {
+    "title": "Economics be damned",
+    "url": "https://blog.happyfellow.dev/economics-be-damned/",
+    "time": "12-07 11:00",
+    "raw_time": "Mon, 07 Dec 2026 05:00:16 -0600"
+   },
+   {
+    "title": "Document Everything",
+    "url": "https://gracefulliberty.com/articles/document-everything/",
+    "time": "12-07 13:58",
+    "raw_time": "Mon, 07 Dec 2026 07:58:27 -0600"
+   },
+   {
+    "title": "Yes, P-256 is probably cooked",
+    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "time": "12-07 10:03",
+    "raw_time": "Mon, 07 Dec 2026 04:03:24 -0600"
+   },
+   {
+    "title": "Security incident follow-up",
+    "url": "https://hex.pm/blog/security-incident-follow-up",
+    "time": "12-07 16:25",
+    "raw_time": "Mon, 07 Dec 2026 10:25:49 -0600"
+   },
+   {
+    "title": "What are you doing this week?",
+    "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+    "time": "12-07 12:34",
+    "raw_time": "Mon, 07 Dec 2026 06:34:03 -0600"
+   },
+   {
+    "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+    "url": "https://agus.red/writeups/tcp-port-hijack/",
+    "time": "12-07 22:03",
+    "raw_time": "Mon, 07 Dec 2026 16:03:33 -0600"
+   }
+  ]
+ },
+ {
+  "source": "Product Hunt",
+  "source_url": "https://www.producthunt.com/feed",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "producthunt",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.102,
+  "items": [
+   {
+    "title": "Featurebase",
+    "url": "https://www.producthunt.com/products/featurebase",
+    "time": "12-08 01:57",
+    "raw_time": "2026-12-07T17:57:56-08:00"
+   },
+   {
+    "title": "OpenPencil",
+    "url": "https://www.producthunt.com/products/openpencil-2",
+    "time": "12-08 01:57",
+    "raw_time": "2026-12-07T17:57:40-08:00"
+   },
+   {
+    "title": "Human Context MCP",
+    "url": "https://www.producthunt.com/products/socialprofiler",
+    "time": "12-08 01:54",
+    "raw_time": "2026-12-07T17:54:29-08:00"
+   },
+   {
+    "title": "Alesia",
+    "url": "https://www.producthunt.com/products/alesia",
+    "time": "12-08 01:31",
+    "raw_time": "2026-12-07T17:31:02-08:00"
+   },
+   {
+    "title": "Postproxy Ads",
+    "url": "https://www.producthunt.com/products/postproxy",
+    "time": "12-08 01:31",
+    "raw_time": "2026-12-07T17:31:37-08:00"
+   },
+   {
+    "title": "HelpRange",
+    "url": "https://www.producthunt.com/products/helprange",
+    "time": "12-07 22:36",
+    "raw_time": "2026-12-07T14:36:46-08:00"
+   },
+   {
+    "title": "Opaline",
+    "url": "https://www.producthunt.com/products/rudel",
+    "time": "12-08 01:30",
+    "raw_time": "2026-12-07T17:30:51-08:00"
+   },
+   {
+    "title": "Xtensio for Claude and ChatGPT",
+    "url": "https://www.producthunt.com/products/xtensio",
+    "time": "12-07 22:54",
+    "raw_time": "2026-12-07T14:54:53-08:00"
+   }
+  ]
+ },
+ {
+  "source": "Google News AI（英文）",
+  "source_url": "https://news.google.com/rss/search?q=AI&hl=en-US&gl=US&ceid=US:en",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "googlenews",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.08,
+  "items": [
+   {
+    "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "time": "12-06 20:02",
+    "raw_time": "Sun, 06 Dec 2026 20:02:00 GMT"
+   },
+   {
+    "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+    "time": "12-07 23:26",
+    "raw_time": "Mon, 07 Dec 2026 23:26:57 GMT"
+   },
+   {
+    "title": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
+    "time": "12-08 00:08",
+    "raw_time": "Tue, 08 Dec 2026 00:08:00 GMT"
+   },
+   {
+    "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits - NPR",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdE0xV1lRSkFvams2Wkd6cU9BMlZzczNCVDN1Xy1wWF9sQVpaX2U5OXV0VE9FQVRGSHBMWHlrclFsQmIySWJHc1VmaU5VUUF1R1FWQ3RudEdkY2tzMGtvQzZFSVhIckxuYVF5cFFQUndTbVFuYXlJa0NGYjcwNXc?oc=5",
+    "time": "12-07 10:00",
+    "raw_time": "Mon, 07 Dec 2026 10:00:00 GMT"
+   },
+   {
+    "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+    "time": "12-07 17:53",
+    "raw_time": "Mon, 07 Dec 2026 17:53:00 GMT"
+   },
+   {
+    "title": "Controversies over immigrant healthcare, AI dangers, wildfire costs to test Sacramento lawmakers - Los Angeles Times",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0FqQjJJbXRNaF9aZHVyb1dxNU93bENNekZXZVZWSzBicXctcEhvRk1MM290OWk2QWNEbnY2QlBEellhTllUeWtENzVFYkNVaTJLT0dOSzRpaTkydDVkbzJoNzZBVWVPMWkydGJZNEppOWgtYzBmUzNWWkc4RDNKeDgxOUFIMmh0aGk2NjRlaTdPNVBxRWVGT3NOekljRUZ4OTRDYUJBeVU2aE9wQ3JOSTJsV2NOQ3B3NWJnQTkyQS1zQmRGLWQ1WEhKbmRrRkpHaXlac0txSWpjQm9GTXNF?oc=5",
+    "time": "12-08 01:29",
+    "raw_time": "Tue, 08 Dec 2026 01:29:00 GMT"
+   },
+   {
+    "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5",
+    "time": "12-08 01:00",
+    "raw_time": "Tue, 08 Dec 2026 01:00:00 GMT"
+   },
+   {
+    "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5",
+    "time": "12-08 01:03",
+    "raw_time": "Tue, 08 Dec 2026 01:03:00 GMT"
+   }
+  ]
+ },
+ {
+  "source": "VentureBeat AI",
+  "source_url": "https://venturebeat.com/category/ai/feed/",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "venturebeat",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "fetch_error",
+  "note": "打不开 HTTPError",
+  "elapsed_seconds": 0.122,
+  "items": []
+ },
+ {
+  "source": "OpenAI News",
+  "source_url": "https://openai.com/news/rss.xml",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "openai",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.2s",
+  "elapsed_seconds": 0.214,
+  "items": [
+   {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "time": "12-05 09:00",
+    "raw_time": "Sat, 05 Dec 2026 09:00:00 GMT"
+   },
+   {
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "time": "12-04 16:00",
+    "raw_time": "Fri, 04 Dec 2026 16:00:00 GMT"
+   },
+   {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "time": "12-04 00:00",
+    "raw_time": "Fri, 04 Dec 2026 00:00:00 GMT"
+   },
+   {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "time": "12-03 12:00",
+    "raw_time": "Thu, 03 Dec 2026 12:00:00 GMT"
+   },
+   {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "time": "12-03 14:00",
+    "raw_time": "Thu, 03 Dec 2026 14:00:00 GMT"
+   },
+   {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "time": "12-03 08:00",
+    "raw_time": "Thu, 03 Dec 2026 08:00:00 GMT"
+   },
+   {
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "time": "12-02 20:00",
+    "raw_time": "Wed, 02 Dec 2026 20:00:00 GMT"
+   },
+   {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "time": "12-02 20:00",
+    "raw_time": "Wed, 02 Dec 2026 20:00:00 GMT"
+   }
+  ]
+ },
+ {
+  "source": "Reddit r/artificial",
+  "source_url": "https://www.reddit.com/r/artificial/top/.rss?t=day",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "reddit",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "fetch_error",
+  "note": "打不开 HTTPError",
+  "elapsed_seconds": 0.124,
+  "items": []
+ },
+ {
+  "source": "arXiv cs.AI",
+  "source_url": "https://export.arxiv.org/rss/cs.AI",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "arxiv",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.118,
+  "items": [
+   {
+    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "url": "https://arxiv.org/abs/2612.06323",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+    "url": "https://arxiv.org/abs/2612.06327",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "url": "https://arxiv.org/abs/2612.06334",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "OwnPI: Your Own Principal Investigator",
+    "url": "https://arxiv.org/abs/2612.06341",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+    "url": "https://arxiv.org/abs/2612.06345",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+    "url": "https://arxiv.org/abs/2612.06351",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.06375",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   },
+   {
+    "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+    "url": "https://arxiv.org/abs/2612.06379",
+    "time": "12-07 05:00",
+    "raw_time": "Mon, 07 Dec 2026 00:00:00 -0500"
+   }
+  ]
+ },
+ {
+  "source": "ITmedia AI+（日文）",
+  "source_url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+  "source_type": "rss",
+  "group": "AI",
+  "platform": "itmedia",
+  "lang": "ja",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.433,
+  "items": [
+   {
+    "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
+    "time": "12-08 00:45",
+    "raw_time": "Tue, 08 Dec 2026 09:45:00 +0900"
+   },
+   {
+    "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+    "time": "12-08 00:30",
+    "raw_time": "Tue, 08 Dec 2026 09:30:40 +0900"
+   },
+   {
+    "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
+    "time": "12-08 00:13",
+    "raw_time": "Tue, 08 Dec 2026 09:13:28 +0900"
+   },
+   {
+    "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？　裏側で進むIT基盤刷新",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+    "time": "12-08 00:00",
+    "raw_time": "Tue, 08 Dec 2026 09:00:00 +0900"
+   },
+   {
+    "title": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+    "time": "12-07 23:00",
+    "raw_time": "Tue, 08 Dec 2026 08:00:00 +0900"
+   },
+   {
+    "title": "3万円のAIサブスクで最もコスパがいいのは？　米企業が試算",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/",
+    "time": "12-07 23:00",
+    "raw_time": "Tue, 08 Dec 2026 08:00:00 +0900"
+   },
+   {
+    "title": "AIの費用を成果に連動、予算枠で支出も制御　Zendeskが新料金",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
+    "time": "12-07 23:00",
+    "raw_time": "Tue, 08 Dec 2026 08:00:00 +0900"
+   },
+   {
+    "title": "日程調整「3時間→1時間」に　Anthropic日韓“1人広報”が明かすClaude実践術",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+    "time": "12-07 22:00",
+    "raw_time": "Tue, 08 Dec 2026 07:00:00 +0900"
+   }
+  ]
+ },
+ {
+  "source": "Yahoo Japan 热门（日文）",
+  "source_url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "yahoojp",
+  "lang": "ja",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.4,
+  "items": [
+   {
+    "title": "消費減税関連法案 野党と隔たり",
+    "url": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
+    "time": "12-08 00:57",
+    "raw_time": "Tue, 08 Dec 2026 00:57:19 GMT"
+   },
+   {
+    "title": "ICC 制裁解除の交渉へ協議団設置",
+    "url": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
+    "time": "12-07 23:52",
+    "raw_time": "Mon, 07 Dec 2026 23:52:52 GMT"
+   },
+   {
+    "title": "長射程弾搭載の潜水艦 建造着手へ",
+    "url": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
+    "time": "12-08 01:08",
+    "raw_time": "Tue, 08 Dec 2026 01:08:40 GMT"
+   },
+   {
+    "title": "米誌「パワフルな女性」高市氏1位",
+    "url": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
+    "time": "12-07 23:52",
+    "raw_time": "Mon, 07 Dec 2026 23:52:52 GMT"
+   },
+   {
+    "title": "「私的訓練」3尉の遺体は全身に傷",
+    "url": "https://news.yahoo.co.jp/pickup/6605441?source=rss",
+    "time": "12-08 00:31",
+    "raw_time": "Tue, 08 Dec 2026 00:31:52 GMT"
+   },
+   {
+    "title": "ロンドン中心部にバンクシー新作",
+    "url": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
+    "time": "12-08 01:38",
+    "raw_time": "Tue, 08 Dec 2026 01:38:55 GMT"
+   },
+   {
+    "title": "SNSで炎上の小園海斗 記者の思い",
+    "url": "https://news.yahoo.co.jp/pickup/6605442?source=rss",
+    "time": "12-08 00:04",
+    "raw_time": "Tue, 08 Dec 2026 00:04:05 GMT"
+   },
+   {
+    "title": "福原遥と本田響矢 恋人役で初共演",
+    "url": "https://news.yahoo.co.jp/pickup/6605437?source=rss",
+    "time": "12-07 23:28",
+    "raw_time": "Mon, 07 Dec 2026 23:28:28 GMT"
+   }
+  ]
+ },
+ {
+  "source": "NHK 主要（日文）",
+  "source_url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "nhk",
+  "lang": "ja",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.434,
+  "items": [
+   {
+    "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
+    "time": "08-08 12:54",
+    "raw_time": "Sat, 08 Aug 2026 21:54:30 +0900"
+   },
+   {
+    "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
+    "time": "08-08 14:17",
+    "raw_time": "Sat, 08 Aug 2026 23:17:32 +0900"
+   },
+   {
+    "title": "愛知県内で水難事故相次ぐ 2人死亡",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
+    "time": "08-08 14:06",
+    "raw_time": "Sat, 08 Aug 2026 23:06:51 +0900"
+   },
+   {
+    "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
+    "time": "08-08 11:53",
+    "raw_time": "Sat, 08 Aug 2026 20:53:49 +0900"
+   },
+   {
+    "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
+    "time": "08-08 11:29",
+    "raw_time": "Sat, 08 Aug 2026 20:29:37 +0900"
+   },
+   {
+    "title": "「韓国サッカー協会が外国人審判員に性的接待」韓国メディア",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html",
+    "time": "08-08 09:38",
+    "raw_time": "Sat, 08 Aug 2026 18:38:23 +0900"
+   },
+   {
+    "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
+    "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
+    "time": "08-08 11:55",
+    "raw_time": "Sat, 08 Aug 2026 20:55:50 +0900"
+   }
+  ]
+ },
+ {
+  "source": "韩联社（英文）",
+  "source_url": "https://en.yna.co.kr/RSS/news.xml",
+  "source_type": "rss",
+  "group": "海外",
+  "platform": "yonhap",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "1.1s",
+  "elapsed_seconds": 1.146,
+  "items": [
+   {
+    "title": "Tim Hortons to expand S. Korean outlets to 50 by early 2027",
+    "url": "https://en.yna.co.kr/view/AEN20261208002900320",
+    "time": "12-08 01:44",
+    "raw_time": "Tue, 8 Dec 2026 10:44:26 +0900"
+   },
+   {
+    "title": "Police refer test-taker suspected of AI-assisted cheating to prosecution",
+    "url": "https://en.yna.co.kr/view/AEN20261208002700315",
+    "time": "12-08 01:33",
+    "raw_time": "Tue, 8 Dec 2026 10:33:53 +0900"
+   },
+   {
+    "title": "Justice ministry says will seek to lower minimum age of criminal responsibility by one year to 13",
+    "url": "https://en.yna.co.kr/view/AEN20261208002800315",
+    "time": "12-08 01:33",
+    "raw_time": "Tue, 8 Dec 2026 10:33:41 +0900"
+   },
+   {
+    "title": "(URGENT) Justice ministry says will seek to lower minimum age of criminal responsibility by one year to 13",
+    "url": "https://en.yna.co.kr/view/AEN20261208002600315",
+    "time": "12-08 01:25",
+    "raw_time": "Tue, 8 Dec 2026 10:25:13 +0900"
+   },
+   {
+    "title": "S. Korea, Indiana agree to mutually recognize driver's licenses",
+    "url": "https://en.yna.co.kr/view/AEN20261208002200315",
+    "time": "12-08 01:06",
+    "raw_time": "Tue, 8 Dec 2026 10:06:03 +0900"
+   },
+   {
+    "title": "(LEAD) LG Energy resumes operations at 13 plants after cyberattack",
+    "url": "https://en.yna.co.kr/view/AEN20261208001651320",
+    "time": "12-08 01:01",
+    "raw_time": "Tue, 8 Dec 2026 10:01:55 +0900"
+   },
+   {
+    "title": "S. Korea's arms procurement agency to promote local defense industry at K-DEX",
+    "url": "https://en.yna.co.kr/view/AEN20261208002100315",
+    "time": "12-08 00:51",
+    "raw_time": "Tue, 8 Dec 2026 09:51:32 +0900"
+   },
+   {
+    "title": "(LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle",
+    "url": "https://en.yna.co.kr/view/AEN20261208001151320",
+    "time": "12-08 00:33",
+    "raw_time": "Tue, 8 Dec 2026 09:33:19 +0900"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 美国",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-us",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.144,
+  "items": [
+   {
+    "title": "chris pratt",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:40",
+    "raw_time": "Mon, 7 Dec 2026 17:40:00 -0800"
+   },
+   {
+    "title": "brevyn spann-ford",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:40",
+    "raw_time": "Mon, 7 Dec 2026 17:40:00 -0800"
+   },
+   {
+    "title": "avengers doomsday release date",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:40",
+    "raw_time": "Mon, 7 Dec 2026 17:40:00 -0800"
+   },
+   {
+    "title": "ceedee lamb",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "boston blue",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "abc",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "scott kupor opm federal employee disclosure",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "demarcus lawrence",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 英国",
+  "source_url": "https://trends.google.com/trending/rss?geo=GB",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-gb",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.1,
+  "items": [
+   {
+    "title": "bulls vs nets",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "raptors vs hornets",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-08 01:10",
+    "raw_time": "Mon, 7 Dec 2026 17:10:00 -0800"
+   },
+   {
+    "title": "seahawks vs cowboys",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-08 00:40",
+    "raw_time": "Mon, 7 Dec 2026 16:40:00 -0800"
+   },
+   {
+    "title": "pelicans vs warriors",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-08 00:40",
+    "raw_time": "Mon, 7 Dec 2026 16:40:00 -0800"
+   },
+   {
+    "title": "avengers doomsday",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-08 00:00",
+    "raw_time": "Mon, 7 Dec 2026 16:00:00 -0800"
+   },
+   {
+    "title": "james marsden",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-08 00:00",
+    "raw_time": "Mon, 7 Dec 2026 16:00:00 -0800"
+   },
+   {
+    "title": "when does doomsday come out",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-07 23:50",
+    "raw_time": "Mon, 7 Dec 2026 15:50:00 -0800"
+   },
+   {
+    "title": "paul rudd",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "time": "12-07 23:50",
+    "raw_time": "Mon, 7 Dec 2026 15:50:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 新加坡",
+  "source_url": "https://trends.google.com/trending/rss?geo=SG",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-sg",
+  "lang": "en",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.126,
+  "items": [
+   {
+    "title": "frehiwot gesese",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-08 01:40",
+    "raw_time": "Mon, 7 Dec 2026 17:40:00 -0800"
+   },
+   {
+    "title": "tim teter",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "pelicans vs warriors",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-08 01:10",
+    "raw_time": "Mon, 7 Dec 2026 17:10:00 -0800"
+   },
+   {
+    "title": "pacers vs heat",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-08 00:40",
+    "raw_time": "Mon, 7 Dec 2026 16:40:00 -0800"
+   },
+   {
+    "title": "jensen huang ceo reinstatement lawsuit",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-08 00:10",
+    "raw_time": "Mon, 7 Dec 2026 16:10:00 -0800"
+   },
+   {
+    "title": "money laundering",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-08 00:00",
+    "raw_time": "Mon, 7 Dec 2026 16:00:00 -0800"
+   },
+   {
+    "title": "anthony loke",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-07 23:20",
+    "raw_time": "Mon, 7 Dec 2026 15:20:00 -0800"
+   },
+   {
+    "title": "donald trump",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "time": "12-07 23:20",
+    "raw_time": "Mon, 7 Dec 2026 15:20:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 日本",
+  "source_url": "https://trends.google.com/trending/rss?geo=JP",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-jp",
+  "lang": "ja",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.09,
+  "items": [
+   {
+    "title": "ブルズ 対 ネッツ",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:40",
+    "raw_time": "Mon, 7 Dec 2026 17:40:00 -0800"
+   },
+   {
+    "title": "プルデンシャル",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "尼崎競艇",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "阪神 ジュベナイル フィリーズ 2026",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "fifa女子ランキング",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "へずまりゅう",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "家計",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "ファミマ ペルソナ",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 韩国",
+  "source_url": "https://trends.google.com/trending/rss?geo=KR",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-kr",
+  "lang": "ko",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.1s",
+  "elapsed_seconds": 0.098,
+  "items": [
+   {
+    "title": "초과근무",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:40",
+    "raw_time": "Mon, 7 Dec 2026 16:40:00 -0800"
+   },
+   {
+    "title": "뉴올리언스 대 골든 스테이트",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:30",
+    "raw_time": "Mon, 7 Dec 2026 16:30:00 -0800"
+   },
+   {
+    "title": "지성오",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:30",
+    "raw_time": "Mon, 7 Dec 2026 16:30:00 -0800"
+   },
+   {
+    "title": "비(rain)",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:20",
+    "raw_time": "Mon, 7 Dec 2026 16:20:00 -0800"
+   },
+   {
+    "title": "인플루언서",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:20",
+    "raw_time": "Mon, 7 Dec 2026 16:20:00 -0800"
+   },
+   {
+    "title": "기후변화",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:20",
+    "raw_time": "Mon, 7 Dec 2026 16:20:00 -0800"
+   },
+   {
+    "title": "코디 폰세",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:20",
+    "raw_time": "Mon, 7 Dec 2026 16:20:00 -0800"
+   },
+   {
+    "title": "손지해",
+    "url": "https://trends.google.com/trending/rss?geo=KR",
+    "time": "12-08 00:10",
+    "raw_time": "Mon, 7 Dec 2026 16:10:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 台湾",
+  "source_url": "https://trends.google.com/trending/rss?geo=TW",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-tw",
+  "lang": "zh-tw",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.3s",
+  "elapsed_seconds": 0.284,
+  "items": [
+   {
+    "title": "fomc",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:30",
+    "raw_time": "Mon, 7 Dec 2026 17:30:00 -0800"
+   },
+   {
+    "title": "穩懋",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "pelicans vs warriors",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "聯茂",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "力旺",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "律師",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:00",
+    "raw_time": "Mon, 7 Dec 2026 17:00:00 -0800"
+   },
+   {
+    "title": "零股交易新制",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 01:00",
+    "raw_time": "Mon, 7 Dec 2026 17:00:00 -0800"
+   },
+   {
+    "title": "公牛 對 籃網",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "time": "12-08 00:40",
+    "raw_time": "Mon, 7 Dec 2026 16:40:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "Google Trends 香港",
+  "source_url": "https://trends.google.com/trending/rss?geo=HK",
+  "source_type": "rss",
+  "group": "热搜词",
+  "platform": "gtrends-hk",
+  "lang": "zh-hk",
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.2s",
+  "elapsed_seconds": 0.236,
+  "items": [
+   {
+    "title": "鵜鶘對勇士",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-08 01:40",
+    "raw_time": "Mon, 7 Dec 2026 17:40:00 -0800"
+   },
+   {
+    "title": "失業率",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-08 01:20",
+    "raw_time": "Mon, 7 Dec 2026 17:20:00 -0800"
+   },
+   {
+    "title": "龍 尾村",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-08 01:00",
+    "raw_time": "Mon, 7 Dec 2026 17:00:00 -0800"
+   },
+   {
+    "title": "冷鋒",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-08 00:50",
+    "raw_time": "Mon, 7 Dec 2026 16:50:00 -0800"
+   },
+   {
+    "title": "瑜伽",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-08 00:40",
+    "raw_time": "Mon, 7 Dec 2026 16:40:00 -0800"
+   },
+   {
+    "title": "陳少寶",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-08 00:30",
+    "raw_time": "Mon, 7 Dec 2026 16:30:00 -0800"
+   },
+   {
+    "title": "hong kong weather",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-07 23:50",
+    "raw_time": "Mon, 7 Dec 2026 15:50:00 -0800"
+   },
+   {
+    "title": "美股23小時交易",
+    "url": "https://trends.google.com/trending/rss?geo=HK",
+    "time": "12-07 23:40",
+    "raw_time": "Mon, 7 Dec 2026 15:40:00 -0800"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 牛客",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=nowcoder",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "nowcoder",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.378,
+  "items": [
+   {
+    "title": "不是赢家，只是没有退场——27届秋招复盘",
+    "url": "https://www.nowcoder.com/discuss/958765938516504576",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "是否踩到了什么坑",
+    "url": "https://www.nowcoder.com/discuss/959291467090964480",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "一文讲清楚Agent,harness,runtime三者关系",
+    "url": "https://www.nowcoder.com/discuss/959044422216302592",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "初创小厂值得去吗",
+    "url": "https://www.nowcoder.com/feed/main/detail/32af323a862a45bb90332e5f6180fa7d",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "某一线大厂某部门校招实际情况，顺便说一下应届生校招失败的部分原因",
+    "url": "https://www.nowcoder.com/discuss/959204229439143936",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "985本科港大硕士，RAG项目面试记录",
+    "url": "https://www.nowcoder.com/discuss/959131488123994112",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "签不签搜狐畅游啊",
+    "url": "https://www.nowcoder.com/feed/main/detail/62dcbd8514a24980a96be6c721ed9169",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "1000元外省实习要不要去",
+    "url": "https://www.nowcoder.com/feed/main/detail/eb9da88116df46658ec56acebba9622d",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 凤凰网",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=ifeng",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "ifeng",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.36,
+  "items": [
+   {
+    "title": "华人厨师遇害案12岁嫌疑人今年因重罪级攻击被捕6次",
+    "url": "https://news.ifeng.com/c/8yfJROjEKNh",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "纽约万人集会声援遇害华人厨师，现场有人挑衅被驱离",
+    "url": "https://original.ifeng.com/c/8yfIFJ67x4M",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "华人厨师遇害，特朗普发声谈纽约犯罪问题",
+    "url": "https://original.ifeng.com/c/8yedq5g6IHC",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "华人厨师之死背后：在美国，安心回家要花多少钱？",
+    "url": "https://original.ifeng.com/c/8yfZT7b24DN",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "留学生在日推人致死，日媒炒作中国“仇日教育”，中方回应",
+    "url": "https://news.ifeng.com/c/8yf8sklaNW3",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "从组阁到执政，艾森科特还有几道坎",
+    "url": "https://news.ifeng.com/c/8yfWx9OKixF",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "马航MH370搜索重启，黑匣子数据是否还能被读出来？",
+    "url": "https://news.ifeng.com/c/8yeyOPwSzs5",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "特朗普女婿称普京“政治大师”，欧盟官员：看他的采访很痛苦",
+    "url": "https://news.ifeng.com/c/8yefoFBJMQ3",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 虫部落 最新",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=chongbuluo-latest",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "chongbuluo",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.374,
+  "items": [
+   {
+    "title": "没有购物收到快递？",
+    "url": "https://www.chongbuluo.com/thread-25483-1-1.html",
+    "time": "12-07 10:08",
+    "raw_time": "Mon, 07 Dec 2026 10:08:44 +0000"
+   },
+   {
+    "title": "面向青少年的AI课程，应该教什么？不要纯理论啊，想睡觉了都。",
+    "url": "https://www.chongbuluo.com/thread-25481-1-1.html",
+    "time": "12-07 09:01",
+    "raw_time": "Mon, 07 Dec 2026 09:01:34 +0000"
+   },
+   {
+    "title": "聊一聊生活和生存",
+    "url": "https://www.chongbuluo.com/thread-25480-1-1.html",
+    "time": "12-07 06:25",
+    "raw_time": "Mon, 07 Dec 2026 06:25:27 +0000"
+   },
+   {
+    "title": "这个听书APP真的夯爆了！【元气听书】0.1.1，多平台听书！基本含全",
+    "url": "https://www.chongbuluo.com/thread-25479-1-1.html",
+    "time": "12-07 03:04",
+    "raw_time": "Mon, 07 Dec 2026 03:04:16 +0000"
+   },
+   {
+    "title": "小白的 AI 日记",
+    "url": "https://www.chongbuluo.com/thread-25478-1-1.html",
+    "time": "12-07 00:42",
+    "raw_time": "Mon, 07 Dec 2026 00:42:04 +0000"
+   },
+   {
+    "title": "有没有会课程剪辑的虫友  慕课剪辑",
+    "url": "https://www.chongbuluo.com/thread-25477-1-1.html",
+    "time": "12-06 08:24",
+    "raw_time": "Sun, 06 Dec 2026 08:24:29 +0000"
+   },
+   {
+    "title": "关于被外卖员骂了之后投诉无门",
+    "url": "https://www.chongbuluo.com/thread-25476-1-1.html",
+    "time": "12-05 08:25",
+    "raw_time": "Sat, 05 Dec 2026 08:25:07 +0000"
+   },
+   {
+    "title": "不断的搜集资源有啥用",
+    "url": "https://www.chongbuluo.com/thread-25475-1-1.html",
+    "time": "12-05 01:37",
+    "raw_time": "Sat, 05 Dec 2026 01:37:43 +0000"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 豆瓣",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=douban",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "douban",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.373,
+  "items": [
+   {
+    "title": "可能的爱",
+    "url": "https://movie.douban.com/subject/36847425",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "克拉拉与太阳",
+    "url": "https://movie.douban.com/subject/36392039",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "人人都爱比尔·埃文斯",
+    "url": "https://movie.douban.com/subject/37105480",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "编个丈夫",
+    "url": "https://movie.douban.com/subject/36618556",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "蚊子杯：最后一役",
+    "url": "https://movie.douban.com/subject/37305697",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "童话继姐妹",
+    "url": "https://movie.douban.com/subject/37383586",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "社交清算",
+    "url": "https://movie.douban.com/subject/36871702",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "欢迎来龙餐馆",
+    "url": "https://movie.douban.com/subject/35811064",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow Steam",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=steam",
+  "source_type": "json",
+  "group": "产品",
+  "platform": "steam",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.377,
+  "items": [
+   {
+    "title": "Counter-Strike 2",
+    "url": "https://store.steampowered.com/app/730/CounterStrike_2/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "Dota 2",
+    "url": "https://store.steampowered.com/app/570/Dota_2/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "ROB RUN",
+    "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "Bongo Cat",
+    "url": "https://store.steampowered.com/app/3419430/Bongo_Cat/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "PUBG: BATTLEGROUNDS",
+    "url": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "Team Fortress 2",
+    "url": "https://store.steampowered.com/app/440/Team_Fortress_2/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "Tom Clancy's Rainbow Six Siege",
+    "url": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   },
+   {
+    "title": "Call of Duty®",
+    "url": "https://store.steampowered.com/app/1938090/Call_of_Duty/",
+    "time": "12-08 01:31",
+    "raw_time": "1796693509553"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 腾讯新闻 综合早报",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=tencent-hot",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "tencent",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.382,
+  "items": [
+   {
+    "title": "上海市召开全市领导干部会议，石泰峰宣布中央决定，张国清讲话",
+    "url": "https://view.inews.qq.com/a/20261207A0D1G400",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "中央决定：巴特尔任自然资源部党组书记",
+    "url": "https://view.inews.qq.com/a/20261207A0DDGF00",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "中国航展首日，国产飞机猛签大单",
+    "url": "https://view.inews.qq.com/a/20261207A0940T00",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "估值谈不拢！特斯拉与SpaceX，不合并了",
+    "url": "https://view.inews.qq.com/a/20261207A0D4NF00",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "俄总统新闻秘书说俄美乌三方会谈进程已陷入停滞",
+    "url": "https://view.inews.qq.com/a/20261207A0EM7B00",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "华人厨师地铁遇袭身亡，12岁男嫌犯仅今年就因重罪级攻击被捕6次",
+    "url": "https://view.inews.qq.com/a/20261207A0AQUL00",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "美股收盘：英伟达阴霾不散三大指数集体收跌 中概股逆势走强",
+    "url": "https://view.inews.qq.com/a/20261208A04JVI00",
+    "time": "",
+    "raw_time": ""
+   },
+   {
+    "title": "两部门：全国社会保障基金投资股票等不得高于40%",
+    "url": "https://view.inews.qq.com/a/20261207A0B84700",
+    "time": "",
+    "raw_time": ""
+   }
+  ]
+ },
+ {
+  "source": "NewsNow Freebuf",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=freebuf",
+  "source_type": "json",
+  "group": "科技",
+  "platform": "freebuf",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.38,
+  "items": [
+   {
+    "title": "FreeBuf早报 | 黑客利用WordPress插件漏洞，在站点创建隐藏管理员账号；",
+    "url": "https://www.freebuf.com/news/516622.html",
+    "time": "12-07 10:41",
+    "raw_time": "Mon, 07 Dec 2026 18:41:31 +0800"
+   },
+   {
+    "title": "攻击者利用NVIDIA GPU漏洞入侵韩国国家AI数据中心，植入恶意软件",
+    "url": "https://www.freebuf.com/news/516617.html",
+    "time": "12-07 01:54",
+    "raw_time": "Mon, 07 Dec 2026 09:54:03 +0800"
+   },
+   {
+    "title": "微软活动目录高危漏洞PoC发布，可致攻击者获取SYSTEM权限",
+    "url": "https://www.freebuf.com/news/516612.html",
+    "time": "12-07 01:42",
+    "raw_time": "Mon, 07 Dec 2026 09:42:39 +0800"
+   },
+   {
+    "title": "LG新能源遭遇网络攻击，全球15家电池厂暂停生产",
+    "url": "https://www.freebuf.com/news/516621.html",
+    "time": "12-07 01:01",
+    "raw_time": "Mon, 07 Dec 2026 09:01:33 +0800"
+   },
+   {
+    "title": "攻击者利用AntiFox AI工具入侵微软IIS服务器，窃取AWS凭证",
+    "url": "https://www.freebuf.com/news/516587.html",
+    "time": "12-06 23:23",
+    "raw_time": "Mon, 07 Dec 2026 07:23:36 +0800"
+   },
+   {
+    "title": "开源静态分析工具Zizmor发布，无需运行流水线检测CI/CD配置风险",
+    "url": "https://www.freebuf.com/articles/development/516568.html",
+    "time": "12-06 22:00",
+    "raw_time": "Mon, 07 Dec 2026 06:00:06 +0800"
+   },
+   {
+    "title": "研究：将恶意请求植入AI Agent计划，可绕过安全拒绝机制",
+    "url": "https://www.freebuf.com/articles/ai-security/516555.html",
+    "time": "12-06 21:30",
+    "raw_time": "Mon, 07 Dec 2026 05:30:09 +0800"
+   },
+   {
+    "title": "Exchange 0Day漏洞遭在野利用，针对Outlook网页邮箱用户",
+    "url": "https://www.freebuf.com/news/516456.html",
+    "time": "12-06 19:55",
+    "raw_time": "Mon, 07 Dec 2026 03:55:05 +0800"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 腾讯视频 热搜榜",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=qqvideo-tv-hotsearch",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "qqvideo",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.359,
+  "items": [
+   {
+    "title": "此刻的生活",
+    "url": "https://v.qq.com/x/cover/mzc00200twnytas.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "雪中悍刀行第二季",
+    "url": "https://v.qq.com/x/cover/mzc00200y8cgfo1.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "兰香如故",
+    "url": "https://v.qq.com/x/cover/mzc00200803dr6b.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "多喜一家人",
+    "url": "https://v.qq.com/x/cover/mzc002006266llu.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "走马上任",
+    "url": "https://v.qq.com/x/cover/mzc00200zsqz54y.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "伟大的长征",
+    "url": "https://v.qq.com/x/cover/mzc00200p1ilkw3.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "京城奇探",
+    "url": "https://v.qq.com/x/cover/mzc00200b0an1br.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   },
+   {
+    "title": "风生水起",
+    "url": "https://v.qq.com/x/cover/mzc002009mpc3y6.html",
+    "time": "12-08 00:00",
+    "raw_time": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "source": "NewsNow 爱奇艺 热播榜",
+  "source_url": "https://newsnow.busiyi.world/api/s?id=iqiyi-hot-ranklist",
+  "source_type": "json",
+  "group": "热榜",
+  "platform": "iqiyi",
+  "lang": null,
+  "fallback_for": null,
+  "status": "items",
+  "note": "0.4s",
+  "elapsed_seconds": 0.397,
+  "items": [
+   {
+    "title": "两京十五日",
+    "url": "https://www.iqiyi.com/v_1ewmjgivkm4.html",
+    "time": "11-20 00:00",
+    "raw_time": "2026-11-20"
+   },
+   {
+    "title": "哈哈哈哈哈特别篇",
+    "url": "https://www.iqiyi.com/v_10kx8gvlmqk.html",
+    "time": "12-06 00:00",
+    "raw_time": "2026-12-6"
+   },
+   {
+    "title": "风生水起",
+    "url": "https://www.iqiyi.com/v_hzb9amhrv8.html",
+    "time": "11-27 00:00",
+    "raw_time": "2026-11-27"
+   },
+   {
+    "title": "2026爱奇艺尖叫之夜",
+    "url": "https://www.iqiyi.com/v_2gczanks76o.html",
+    "time": "12-05 00:00",
+    "raw_time": "2026-12-5"
+   },
+   {
+    "title": "小城良方",
+    "url": "https://www.iqiyi.com/v_eienwprun0.html",
+    "time": "10-21 00:00",
+    "raw_time": "2026-10-21"
+   },
+   {
+    "title": "伟大的长征",
+    "url": "https://www.iqiyi.com/v_1jm50v4hx7c.html",
+    "time": "10-09 00:00",
+    "raw_time": "2026-10-9"
+   },
+   {
+    "title": "音乐缘计划第3季",
+    "url": "https://www.iqiyi.com/v_21hrr8pcf64.html",
+    "time": "10-30 00:00",
+    "raw_time": "2026-10-30"
+   },
+   {
+    "title": "骨鉴卿心",
+    "url": "https://www.iqiyi.com/v_159s9ohr5oo.html",
+    "time": "11-26 00:00",
+    "raw_time": "2026-11-26"
+   }
+  ]
+ }
+]
