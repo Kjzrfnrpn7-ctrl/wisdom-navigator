@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at_utc": "2026-12-26T12:59:50.064728+00:00",
+  "started_at_utc": "2026-12-26T21:48:11.155871+00:00",
   "upstream_repo": "adsorgcn/WorkBuddy",
   "upstream_tag": "v2.3.15",
   "upstream_commit": "6efcffe70211080a18d4155c9f6739663b61a4b0",
@@ -16,26 +16,26 @@
     "UTC",
     "UTC"
   ],
-  "github_run_id": "51951159747",
+  "github_run_id": "52013515484",
   "github_run_attempt": "1",
-  "collector_commit": "bbd1edc3abc41da1f60476b584c1aec90dc8a0ba",
+  "collector_commit": "1b3116b21d5d1386f918a8a2703d4a31f92df5fd",
   "status": "partial",
   "configured_sources": 84,
   "disabled_sources": 0,
   "attempted_sources": 84,
   "source_records": 84,
-  "sources_with_items": 75,
+  "sources_with_items": 76,
   "sources_empty_or_unparsed": 1,
-  "failed_sources": 8,
+  "failed_sources": 7,
   "source_status_counts": {
-    "items": 75,
+    "items": 76,
     "empty_or_unparsed": 1,
-    "fetch_error": 8,
+    "fetch_error": 7,
     "parse_error": 0,
     "config_error": 0,
     "collector_error": 0
   },
-  "item_count": 593,
+  "item_count": 600,
   "item_count_is_unique": false,
   "source_results": [
     {
@@ -54,7 +54,7 @@
       "source": "量子位",
       "status": "items",
       "item_count": 8,
-      "note": "1.5s"
+      "note": "1.8s"
     },
     {
       "source": "InfoQ 中文",
@@ -66,67 +66,67 @@
       "source": "橘鸦AI早报",
       "status": "empty_or_unparsed",
       "item_count": 0,
-      "note": "0.1s"
+      "note": "0.2s"
     },
     {
       "source": "Readhub",
       "status": "items",
       "item_count": 8,
-      "note": "1.6s"
+      "note": "1.5s"
     },
     {
       "source": "阮一峰周刊",
       "status": "items",
       "item_count": 3,
-      "note": "0.4s"
+      "note": "0.1s"
     },
     {
       "source": "知乎热榜",
       "status": "items",
       "item_count": 8,
-      "note": "1.5s"
+      "note": "1.3s"
     },
     {
       "source": "百度热搜",
       "status": "items",
       "item_count": 8,
-      "note": "1.6s"
+      "note": "1.5s"
     },
     {
       "source": "百度热搜直连",
       "status": "items",
       "item_count": 8,
-      "note": "2.0s"
+      "note": "2.1s"
     },
     {
       "source": "B站热门",
       "status": "items",
       "item_count": 8,
-      "note": "0.6s"
+      "note": "0.5s"
     },
     {
       "source": "头条热榜",
       "status": "items",
       "item_count": 8,
-      "note": "1.2s"
+      "note": "0.8s"
     },
     {
       "source": "澎湃热榜",
       "status": "items",
       "item_count": 8,
-      "note": "1.6s"
+      "note": "2.4s"
     },
     {
       "source": "贴吧热议",
       "status": "items",
       "item_count": 8,
-      "note": "1.5s"
+      "note": "3.0s"
     },
     {
       "source": "参考消息",
-      "status": "fetch_error",
-      "item_count": 0,
-      "note": "打不开 URLError"
+      "status": "items",
+      "item_count": 8,
+      "note": "2.1s"
     },
     {
       "source": "NewsNow 微博",
@@ -144,13 +144,13 @@
       "source": "NewsNow 掘金",
       "status": "items",
       "item_count": 8,
-      "note": "0.6s"
+      "note": "0.7s"
     },
     {
       "source": "NewsNow 虎扑",
       "status": "items",
       "item_count": 8,
-      "note": "0.3s"
+      "note": "0.5s"
     },
     {
       "source": "NewsNow 财联社热门",
@@ -162,25 +162,25 @@
       "source": "金十快讯",
       "status": "items",
       "item_count": 8,
-      "note": "1.1s"
+      "note": "1.2s"
     },
     {
       "source": "36氪快讯",
       "status": "items",
       "item_count": 8,
-      "note": "1.7s"
+      "note": "1.5s"
     },
     {
       "source": "IT之家",
       "status": "items",
       "item_count": 8,
-      "note": "0.5s"
+      "note": "0.6s"
     },
     {
       "source": "钛媒体",
       "status": "items",
       "item_count": 8,
-      "note": "4.3s"
+      "note": "3.4s"
     },
     {
       "source": "华尔街见闻快讯",
@@ -216,19 +216,19 @@
       "source": "cnBeta",
       "status": "items",
       "item_count": 8,
-      "note": "4.4s"
+      "note": "4.5s"
     },
     {
       "source": "Solidot",
       "status": "items",
       "item_count": 8,
-      "note": "1.3s"
+      "note": "1.5s"
     },
     {
       "source": "开源中国",
       "status": "items",
       "item_count": 8,
-      "note": "4.8s"
+      "note": "2.7s"
     },
     {
       "source": "少数派",
@@ -246,13 +246,13 @@
       "source": "小众软件",
       "status": "items",
       "item_count": 8,
-      "note": "0.3s"
+      "note": "0.6s"
     },
     {
       "source": "V2EX 热门",
       "status": "items",
       "item_count": 8,
-      "note": "0.1s"
+      "note": "0.2s"
     },
     {
       "source": "HelloGitHub",
@@ -264,7 +264,7 @@
       "source": "HN 中文",
       "status": "items",
       "item_count": 8,
-      "note": "0.2s"
+      "note": "0.3s"
     },
     {
       "source": "Product Hunt 中文",
@@ -276,13 +276,13 @@
       "source": "BestBlogs",
       "status": "items",
       "item_count": 8,
-      "note": "0.5s"
+      "note": "0.6s"
     },
     {
       "source": "NewsNow 联合早报",
       "status": "items",
       "item_count": 8,
-      "note": "0.3s"
+      "note": "0.4s"
     },
     {
       "source": "NewsNow 酷安",
@@ -294,7 +294,7 @@
       "source": "NewsNow MKTNews 快讯",
       "status": "items",
       "item_count": 8,
-      "note": "0.4s"
+      "note": "0.3s"
     },
     {
       "source": "NewsNow 懂球帝",
@@ -312,12 +312,12 @@
       "source": "NewsNow 远景论坛 Win11",
       "status": "items",
       "item_count": 8,
-      "note": "4.6s"
+      "note": "4.5s"
     },
     {
       "source": "NewsNow 雪球 热门股票",
       "status": "items",
-      "item_count": 7,
+      "item_count": 6,
       "note": "0.3s"
     },
     {
@@ -360,19 +360,19 @@
       "source": "MIT Technology Review",
       "status": "items",
       "item_count": 8,
-      "note": "0.2s"
+      "note": "0.1s"
     },
     {
       "source": "BBC Technology",
       "status": "items",
       "item_count": 8,
-      "note": "0.3s"
+      "note": "0.2s"
     },
     {
       "source": "Wired",
       "status": "items",
       "item_count": 8,
-      "note": "0.1s"
+      "note": "0.2s"
     },
     {
       "source": "The Information",
@@ -384,7 +384,7 @@
       "source": "Lobsters",
       "status": "items",
       "item_count": 8,
-      "note": "0.2s"
+      "note": "0.3s"
     },
     {
       "source": "Product Hunt",
@@ -396,7 +396,7 @@
       "source": "Google News AI（英文）",
       "status": "items",
       "item_count": 8,
-      "note": "0.5s"
+      "note": "0.6s"
     },
     {
       "source": "VentureBeat AI",
@@ -426,19 +426,19 @@
       "source": "ITmedia AI+（日文）",
       "status": "items",
       "item_count": 8,
-      "note": "0.7s"
+      "note": "0.6s"
     },
     {
       "source": "Yahoo Japan 热门（日文）",
       "status": "items",
       "item_count": 8,
-      "note": "0.8s"
+      "note": "1.0s"
     },
     {
       "source": "NHK 主要（日文）",
       "status": "items",
       "item_count": 7,
-      "note": "0.2s"
+      "note": "0.5s"
     },
     {
       "source": "韩联社（英文）",
@@ -468,7 +468,7 @@
       "source": "Google Trends 日本",
       "status": "items",
       "item_count": 8,
-      "note": "0.3s"
+      "note": "0.4s"
     },
     {
       "source": "Google Trends 韩国",
@@ -480,7 +480,7 @@
       "source": "Google Trends 台湾",
       "status": "items",
       "item_count": 8,
-      "note": "0.7s"
+      "note": "0.3s"
     },
     {
       "source": "Google Trends 香港",
@@ -534,7 +534,7 @@
       "source": "NewsNow 腾讯视频 热搜榜",
       "status": "items",
       "item_count": 8,
-      "note": "0.3s"
+      "note": "0.6s"
     },
     {
       "source": "NewsNow 爱奇艺 热播榜",
@@ -543,6 +543,6 @@
       "note": "0.3s"
     }
   ],
-  "collected_at_utc": "2026-12-26T13:00:01.440767+00:00",
-  "duration_seconds": 11.376
+  "collected_at_utc": "2026-12-26T21:48:22.050055+00:00",
+  "duration_seconds": 10.894
 }
